@@ -25,7 +25,7 @@ Selesai bila: halaman uji menampilkan semua gaya tipografi dan warna sesuai DESI
 
 ## Fase 2: Kerangka global (6 jam)
 
-- [ ] T2.1 Layout utama: header, footer, slot konten. (1)
+- [x] T2.1 Layout utama: header, footer, slot konten. (1)
 - [ ] T2.2 Scroll halus Lenis terhubung ke ScrollTrigger. (1)
 - [ ] T2.3 Navigasi atas dengan `sliding-nav-indicator`. (1)
 - [ ] T2.4 Menu layar penuh untuk mobile (`menu-fullscreen-overlay`). (1,5)
