@@ -3,6 +3,7 @@ import SplitLines from '@/effects/SplitLines.jsx';
 import CircleReveal from '@/effects/CircleReveal.jsx';
 import ImageSlice from '@/effects/ImageSlice.jsx';
 import BeforeAfter from '@/effects/BeforeAfter.jsx';
+import { TLink } from '@/effects/PageTransition.jsx';
 import Img from '@/components/Img.jsx';
 import NotFound from '@/pages/NotFound.jsx';
 import projects from '@/data/projects.json';
@@ -11,6 +12,8 @@ export default function Project() {
   const { slug } = useParams();
   const project = projects.find((p) => p.slug === slug);
   if (!project) return <NotFound />;
+
+  const next = projects[(projects.indexOf(project) + 1) % projects.length];
 
   const facts = [
     ['Lokasi', project.location],
@@ -58,6 +61,13 @@ export default function Project() {
           />
         </section>
       )}
+
+      <nav className="pj-next section container" aria-label="Karya berikutnya">
+        <TLink to={'/karya/' + next.slug} className="pj-next__link" data-cursor="Lihat">
+          <span className="label muted">Karya berikutnya · {next.number}</span>
+          <span className="display-xl">{next.title}</span>
+        </TLink>
+      </nav>
     </main>
   );
 }

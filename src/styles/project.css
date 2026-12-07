@@ -33,3 +33,9 @@
   background: var(--paper); color: var(--ink); pointer-events: auto; cursor: ew-resize;
 }
 .ba img { pointer-events: none; -webkit-user-drag: none; }
+
+/* Karya berikutnya */
+.pj-next { border-top: 1px solid var(--line); margin-top: var(--s-6); }
+.pj-next__link { display: grid; gap: var(--s-3); }
+.pj-next__link .display-xl { transition: font-style var(--dur-s); }
+.pj-next__link:hover .display-xl, .pj-next__link:focus-visible .display-xl { font-style: italic; }
