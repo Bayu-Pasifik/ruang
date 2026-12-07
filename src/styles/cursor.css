@@ -14,3 +14,9 @@ html.has-cursor .cursor, html.has-cursor .cursor__label {
 .cursor__label { color: var(--paper); white-space: nowrap; font-size: 0.6875rem; will-change: transform; }
 html.has-cursor, html.has-cursor a, html.has-cursor button, html.has-cursor [role='slider'] { cursor: none; }
 html.has-cursor input, html.has-cursor textarea { cursor: text; }
+
+/* Perangkat sentuh: kursor khusus mati total, kursor bawaan tetap */
+@media (pointer: coarse), (hover: none) {
+  .cursor, .cursor__label { display: none !important; }
+  html.has-cursor, html.has-cursor a, html.has-cursor button, html.has-cursor [role='slider'] { cursor: auto; }
+}

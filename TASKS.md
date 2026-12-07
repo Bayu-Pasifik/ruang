@@ -77,7 +77,7 @@ Selesai bila: 8 halaman detail bisa dibuka dari indeks dan dari URL langsung.
 
 - [x] T7.1 `custom-cursor-dengan-label` dengan label berubah per konteks. (2)
 - [x] T7.2 `cursor-blend-mode` di atas foto. (0,5)
-- [ ] T7.3 Matikan seluruh kursor khusus di perangkat sentuh (`pointer: coarse`). (0,5)
+- [x] T7.3 Matikan seluruh kursor khusus di perangkat sentuh (`pointer: coarse`). (0,5)
 
 ## Fase 8: Aksesibilitas dan performa (6 jam)
 
