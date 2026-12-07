@@ -1,0 +1,8 @@
+/* Detail karya */
+.pj-head { padding-top: var(--s-6); padding-bottom: var(--s-5); row-gap: var(--s-3); }
+.pj-title { max-width: 12ch; }
+@media (min-width: 900px) { .pj-title { max-width: none; } }
+.pj-cover { position: relative; width: 100%; height: min(82svh, 56vw); min-height: 320px; overflow: hidden; }
+.pj-info { row-gap: var(--s-5); }
+.pj-facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4) var(--gutter); align-content: start; margin: 0; }
+.pj-fact dd { margin: 0; font-size: var(--fs-body-l); }

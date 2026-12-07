@@ -1,0 +1,47 @@
+import { useParams } from 'react-router-dom';
+import SplitLines from '@/effects/SplitLines.jsx';
+import CircleReveal from '@/effects/CircleReveal.jsx';
+import Img from '@/components/Img.jsx';
+import NotFound from '@/pages/NotFound.jsx';
+import projects from '@/data/projects.json';
+
+export default function Project() {
+  const { slug } = useParams();
+  const project = projects.find((p) => p.slug === slug);
+  if (!project) return <NotFound />;
+
+  const facts = [
+    ['Lokasi', project.location],
+    ['Luas', `${project.area} m²`],
+    ['Tahun', project.year],
+    ['Peran', project.role],
+  ];
+
+  return (
+    <main id="main" key={project.slug}>
+      <header className="container pj-head grid">
+        <p className="label muted col-1-8">{project.number} · {project.category}</p>
+        <SplitLines as="h1" className="display-xl pj-title col-1-8" delay={0.2}>{project.title}</SplitLines>
+      </header>
+
+      <CircleReveal className="pj-cover ph">
+        <Img photo={project.cover} sizes="100vw" priority fill />
+      </CircleReveal>
+
+      <section className="container grid pj-info section--tight" aria-label="Data proyek">
+        <dl className="pj-facts col-1-6">
+          {facts.map(([k, v]) => (
+            <div key={k} className="pj-fact">
+              <dt className="label muted">{k}</dt>
+              <dd>{v}</dd>
+            </div>
+          ))}
+        </dl>
+        <div className="col-7-12 stack">
+          <p className="body-l">{project.summary}</p>
+          <p className="body muted measure">{project.text}</p>
+        </div>
+      </section>
+    </main>
+  );
+}

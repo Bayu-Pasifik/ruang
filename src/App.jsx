@@ -6,6 +6,7 @@ import About from '@/pages/About.jsx';
 import Contact from '@/pages/Contact.jsx';
 import NotFound from '@/pages/NotFound.jsx';
 import Styleguide from '@/pages/Styleguide.jsx';
+import Project from '@/pages/Project.jsx';
 import Preloader from '@/effects/Preloader.jsx';
 
 export default function App() {
@@ -16,6 +17,7 @@ export default function App() {
       <Route element={<Layout />}>
         <Route index element={<Home />} />
         <Route path="karya" element={<Work />} />
+        <Route path="karya/:slug" element={<Project />} />
         <Route path="tentang" element={<About />} />
         <Route path="kontak" element={<Contact />} />
         <Route path="gaya" element={<Styleguide />} />
