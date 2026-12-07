@@ -1,0 +1,13 @@
+/* Tentang */
+.about-story { row-gap: var(--s-6); padding-bottom: var(--s-7); }
+.about-photo { margin: 0; }
+.about-frame { width: 100%; aspect-ratio: 4 / 5; }
+.about-photo figcaption { margin-top: var(--s-2); }
+@media (min-width: 900px) {
+  .about-story { row-gap: 0; align-items: start; }
+  .about-text--a { grid-column: 1 / 5; grid-row: 1; padding-top: var(--s-6); }
+  .about-photo--a { grid-column: 6 / 10; grid-row: 1 / 3; }
+  .about-photo--b { grid-column: 2 / 6; grid-row: 2 / 4; margin-top: var(--s-6); }
+  .about-text--b { grid-column: 8 / 13; grid-row: 3; padding-top: var(--s-7); }
+}
+.about-wide__frame { width: 100%; aspect-ratio: 16 / 9; max-height: 80svh; }
