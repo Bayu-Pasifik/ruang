@@ -1,0 +1,14 @@
+/* Beranda: hero */
+.hero { padding-block: var(--s-5) var(--s-6); row-gap: var(--s-5); align-items: end; }
+.hero__text { display: flex; flex-direction: column; gap: var(--s-4); align-items: flex-start; }
+.hero__title { max-width: 11ch; }
+.hero__frame { aspect-ratio: 4 / 5; width: 100%; }
+.hero__caption { margin-top: var(--s-2); }
+.hero__cta { margin-top: var(--s-3); }
+@media (min-width: 900px) {
+  .hero { min-height: calc(100svh - var(--header-h)); padding-block: var(--s-6); }
+  .hero__text { grid-column: 1 / 8; align-self: end; }
+  .hero__title { max-width: none; }
+  .hero__figure { grid-column: 9 / 13; align-self: stretch; display: flex; flex-direction: column; justify-content: flex-end; }
+  .hero__frame { aspect-ratio: auto; flex: 1; min-height: 0; }
+}
