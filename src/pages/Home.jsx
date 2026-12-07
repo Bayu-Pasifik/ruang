@@ -1,3 +1,4 @@
+import WordHighlight from '@/effects/WordHighlight.jsx';
 import SplitLines from '@/effects/SplitLines.jsx';
 import Parallax from '@/effects/Parallax.jsx';
 import Img from '@/components/Img.jsx';
@@ -21,6 +22,13 @@ export default function Home() {
           </Parallax>
           <figcaption className="label muted hero__caption">Rumah Teduh, Bandung · 2025</figcaption>
         </figure>
+      </section>
+
+      <section className="section statement container grid" aria-label="Pernyataan studio">
+        <p className="label muted col-10-12 statement__label">Cara kerja kami</p>
+        <WordHighlight className="body-l statement__text col-1-8">
+          Kami percaya rumah yang baik tidak berteriak. Ia memberi tempat bagi cahaya, udara, dan orang-orang di dalamnya. Setiap proyek dimulai dari tanah dan iklimnya, lalu bahan yang jujur, lalu ruang yang cukup untuk bernapas. Sisanya adalah ketekunan dalam detail.
+        </WordHighlight>
       </section>
     </main>
   );
