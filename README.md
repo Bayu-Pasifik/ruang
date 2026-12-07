@@ -65,8 +65,8 @@ Tambahan kecil dari DESIGN.md: `Magnetic.jsx` (tombol "Hubungi kami") dan `Scram
 
 ## Bahasa dan tema
 
-- **Dua bahasa**: Indonesia dan Inggris. Tombol ID/EN di header; pilihan tersimpan, dan kunjungan pertama mengikuti bahasa peramban. Teks ada di  dan , data proyek memakai bidang .
-- **Mode gelap**: tombol di header, tersimpan, awalnya mengikuti preferensi sistem. Token di ; kontrasnya dicek oleh .
+- **Dua bahasa**: Indonesia dan Inggris. Tombol ID/EN di header; pilihan tersimpan, dan kunjungan pertama mengikuti bahasa peramban. Teks ada di `src/i18n/id.js` dan `src/i18n/en.js`, data proyek memakai bidang `*_en`.
+- **Mode gelap**: tombol di header, tersimpan, awalnya mengikuti preferensi sistem. Token di `tokens.css`; kontrasnya dicek oleh `npm run contrast`.
 - Halaman 404 memakai animasi denah yang digambar garis demi garis.
 
 ## Aksesibilitas dan gerak

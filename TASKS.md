@@ -109,7 +109,7 @@ Catatan: GitHub Pages tidak mendukung rute SPA langsung. Gunakan `HashRouter` at
 - [x] Versi bahasa Inggris.
 - [x] Mode gelap.
 - [x] Animasi halaman 404.
-- [ ] Domain khusus.
+- [ ] Domain khusus. (Belum: butuh domain milik pemilik. Langkah: beli domain, tambahkan `public/CNAME`, ubah `base` di `vite.config.js` menjadi `/`, dan perbarui `SITE_URL` di `src/data/seo.js`.)
 
 ## Urutan prioritas jika waktu terbatas
 
