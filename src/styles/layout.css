@@ -67,3 +67,16 @@ main { padding-top: var(--header-h); min-height: 100vh; }
 /* Bar progres scroll */
 .progress { position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 200; pointer-events: none; }
 .progress__bar { height: 100%; background: var(--clay); transform: scaleX(0); transform-origin: 0 50%; }
+
+/* Tirai transisi halaman */
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  place-items: center;
+  transform: translateY(100%);
+  pointer-events: none;
+  will-change: transform;
+}
+.curtain__logo { font-family: var(--font-display); font-style: italic; font-size: var(--fs-display-m); }

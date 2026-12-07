@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { TLink } from '@/effects/PageTransition.jsx';
 import Scramble from '@/effects/Scramble.jsx';
 import { site } from '@/data/site.js';
 
@@ -29,7 +29,7 @@ export default function Footer() {
         </div>
         <p className="label footer__fine">
           <span>© 2026 {site.name}. Studio fiktif untuk portofolio.</span>
-          <Link className="link" to="/tentang">Atribusi foto</Link>
+          <TLink className="link" to="/tentang">Atribusi foto</TLink>
         </p>
       </div>
     </footer>

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
+import { TLink } from '@/effects/PageTransition.jsx';
 import SlidingNav from '@/effects/SlidingNav.jsx';
 import MenuOverlay from '@/effects/MenuOverlay.jsx';
 import { nav, site } from '@/data/site.js';
@@ -21,10 +22,10 @@ export default function Header() {
     <>
       <header className="header">
         <div className="header__inner container">
-          <Link to="/" className="header__logo" aria-label={`${site.name}, beranda`}>
+          <TLink to="/" className="header__logo" aria-label={`${site.name}, beranda`}>
             <em>{site.name}</em>
-          </Link>
-          <SlidingNav items={nav} className="header__nav" linkClass="header__link label" />
+          </TLink>
+          <SlidingNav as={TLink} items={nav} className="header__nav" linkClass="header__link label" />
           <button
             ref={btn}
             type="button"
@@ -37,7 +38,7 @@ export default function Header() {
           </button>
         </div>
       </header>
-      <MenuOverlay open={open} onClose={close} items={items}>
+      <MenuOverlay as={TLink} open={open} onClose={close} items={items}>
         <p className="menu__foot label container">{site.email}</p>
       </MenuOverlay>
     </>

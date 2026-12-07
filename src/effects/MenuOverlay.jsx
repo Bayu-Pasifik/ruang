@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
+
 import { gsap, reduced } from './gsap.js';
 import { lockScroll } from './smoothScroll.js';
 
 // menu-fullscreen-overlay: tirai --night naik dari bawah, tautan masuk berurutan.
-export default function MenuOverlay({ open, onClose, items, as: LinkTag = Link, children }) {
+export default function MenuOverlay({ open, onClose, items, as: LinkTag, children }) {
   const root = useRef(null);
   const first = useRef(true);
 
