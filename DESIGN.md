@@ -25,12 +25,12 @@ Paleta hangat dan mineral, terinspirasi beton, plester, dan kayu.
 | `--ink` | `#1B1A18` | Teks utama |
 | `--ink-2` | `#5C5850` | Teks pendukung, keterangan |
 | `--line` | `#C9C3B7` | Garis tipis, pemisah |
-| `--clay` | `#B4552D` | Satu-satunya aksen: tautan aktif, penanda, hitungan |
+| `--clay` | `#A64A24` | Satu-satunya aksen: tautan aktif, penanda, hitungan |
 | `--night` | `#14130F` | Latar bagian gelap (tirai, preloader, penutup) |
 
 Aturan:
 - Aksen `--clay` hanya dipakai pada elemen kecil. Tidak pernah sebagai latar besar.
-- Kontras: `--ink` di atas `--paper` sekitar 15:1. `--ink-2` di atas `--paper` minimal 6:1. `--clay` di atas `--paper` sekitar 4,6:1, jadi hanya untuk teks 18px ke atas atau ikon.
+- Kontras: `--ink` di atas `--paper` sekitar 15:1. `--ink-2` di atas `--paper` minimal 6:1. `--clay` di atas `--paper` 5,0:1 (lolos AA untuk teks kecil). Di atas `--night` hanya 3,2:1, jadi di sana hanya untuk teks besar atau ikon.
 - Bagian gelap (`--night`) memakai teks `--paper`.
 - Semua nilai di atas harus diperiksa ulang dengan alat kontras sebelum dikunci.
 
@@ -163,7 +163,7 @@ Contoh tombol: "Lihat karya", "Hubungi kami", "Karya berikutnya".
 
 ## 10. Daftar periksa sebelum rilis
 
-- [ ] Semua warna dan kontras diperiksa dengan alat.
+- [x] Semua warna dan kontras diperiksa dengan alat (`node scripts/contrast.mjs`).
 - [ ] Tidak ada gerakan yang menganimasikan layout (`width`, `top`, dan sejenisnya).
 - [ ] Setiap bagian layar punya paling banyak satu efek utama.
 - [ ] Mode reduced motion diuji di setiap halaman.

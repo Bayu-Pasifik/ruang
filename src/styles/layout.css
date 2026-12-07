@@ -93,3 +93,4 @@ main { padding-top: var(--header-h); min-height: 100vh; }
 }
 .preloader__num { font-variant-numeric: tabular-nums; color: var(--paper); }
 .preloader__num span { color: var(--paper); }
+.menu__num { color: rgba(241, 238, 232, 0.6); }

@@ -72,7 +72,7 @@ export default function MenuOverlay({ open, onClose, items, as: LinkTag, childre
         {items.map((item, i) => (
           <li key={item.to} className="menu__row">
             <LinkTag to={item.to} className="menu__link display-l" data-menu-item onClick={onClose}>
-              <span className="label accent menu__num">0{i + 1}</span>
+              <span className="label menu__num">0{i + 1}</span>
               {item.label}
             </LinkTag>
           </li>
