@@ -1,0 +1,472 @@
+[
+  {
+    "slug": "rumah-teduh",
+    "title": "Rumah Teduh",
+    "number": "01",
+    "category": "Rumah",
+    "year": 2025,
+    "location": "Bandung",
+    "area": 240,
+    "role": "Arsitektur dan interior",
+    "summary": "Rumah keluarga dengan halaman tengah yang menjaga udara tetap bergerak.",
+    "text": "Lahan sempit di lereng utara kami baca sebagai halaman tengah. Semua ruang menghadap ke sana. Atap lebar menahan hujan dan panas, sementara dinding bata ekspos dibiarkan menua tanpa cat.",
+    "featured": 0,
+    "cover": {
+      "src": "img/projects/rumah-teduh/01",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Rumah Teduh, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+    },
+    "photos": [
+      {
+        "src": "img/projects/rumah-teduh/01",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Rumah Teduh, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      },
+      {
+        "src": "img/projects/rumah-teduh/02",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Rumah Teduh, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/rumah-teduh/03",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Rumah Teduh, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+      },
+      {
+        "src": "img/projects/rumah-teduh/04",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Rumah Teduh, foto 4: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      },
+      {
+        "src": "img/projects/rumah-teduh/05",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Rumah Teduh, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+      },
+      {
+        "src": "img/projects/rumah-teduh/06",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Rumah Teduh, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      }
+    ]
+  },
+  {
+    "slug": "kantor-lantai-9",
+    "title": "Kantor Lantai 9",
+    "number": "02",
+    "category": "Komersial",
+    "year": 2024,
+    "location": "Jakarta",
+    "area": 820,
+    "role": "Interior dan pengawasan",
+    "summary": "Kantor konsultan dengan satu lantai terbuka dan sembilan ruang rapat kecil.",
+    "text": "Klien meminta ruang kerja tanpa sekat. Kami menjawab dengan satu lantai terbuka, lalu menaruh ruang rapat sebagai kotak kayu yang berdiri sendiri. Akustik diselesaikan dengan panel felt di langit-langit.",
+    "featured": 1,
+    "cover": {
+      "src": "img/projects/kantor-lantai-9/01",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Kantor Lantai 9, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+    },
+    "photos": [
+      {
+        "src": "img/projects/kantor-lantai-9/01",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Kantor Lantai 9, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      },
+      {
+        "src": "img/projects/kantor-lantai-9/02",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Kantor Lantai 9, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/kantor-lantai-9/03",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Kantor Lantai 9, foto 3: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+      },
+      {
+        "src": "img/projects/kantor-lantai-9/04",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Kantor Lantai 9, foto 4: Detail dinding dengan bayangan diagonal dan panel kayu"
+      },
+      {
+        "src": "img/projects/kantor-lantai-9/05",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Kantor Lantai 9, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/kantor-lantai-9/06",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Kantor Lantai 9, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      }
+    ]
+  },
+  {
+    "slug": "paviliun-kopi",
+    "title": "Paviliun Kopi",
+    "number": "03",
+    "category": "Komersial",
+    "year": 2024,
+    "location": "Yogyakarta",
+    "area": 160,
+    "role": "Arsitektur",
+    "summary": "Kedai kopi satu lantai dari bata merah dengan kanopi kayu panjang.",
+    "text": "Bata merah dari pengrajin setempat membentuk dua dinding panjang. Di antaranya ada ruang terbuka dengan satu pohon yang sudah ada sebelum kami datang, dan kami menjaganya.",
+    "featured": 2,
+    "cover": {
+      "src": "img/projects/paviliun-kopi/01",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Paviliun Kopi, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+    },
+    "photos": [
+      {
+        "src": "img/projects/paviliun-kopi/01",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Paviliun Kopi, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      },
+      {
+        "src": "img/projects/paviliun-kopi/02",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Paviliun Kopi, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/paviliun-kopi/03",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Paviliun Kopi, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+      },
+      {
+        "src": "img/projects/paviliun-kopi/04",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Paviliun Kopi, foto 4: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      },
+      {
+        "src": "img/projects/paviliun-kopi/05",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Paviliun Kopi, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/paviliun-kopi/06",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Paviliun Kopi, foto 6: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+      }
+    ]
+  },
+  {
+    "slug": "rumah-di-lereng",
+    "title": "Rumah di Lereng",
+    "number": "04",
+    "category": "Rumah",
+    "year": 2023,
+    "location": "Malang",
+    "area": 310,
+    "role": "Arsitektur dan lanskap",
+    "summary": "Rumah bertingkat yang mengikuti kontur tanah, dengan taman di tiga level.",
+    "text": "Rumah ini tidak meratakan tanah. Lantai mengikuti kontur, tangga menjadi tulang punggung, dan setiap level punya taman kecil sendiri.",
+    "featured": 4,
+    "cover": {
+      "src": "img/projects/rumah-di-lereng/01",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Rumah di Lereng, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+    },
+    "photos": [
+      {
+        "src": "img/projects/rumah-di-lereng/01",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Rumah di Lereng, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      },
+      {
+        "src": "img/projects/rumah-di-lereng/02",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Rumah di Lereng, foto 2: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      },
+      {
+        "src": "img/projects/rumah-di-lereng/03",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Rumah di Lereng, foto 3: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/rumah-di-lereng/04",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Rumah di Lereng, foto 4: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+      },
+      {
+        "src": "img/projects/rumah-di-lereng/05",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Rumah di Lereng, foto 5: Detail dinding dengan bayangan diagonal dan panel kayu"
+      },
+      {
+        "src": "img/projects/rumah-di-lereng/06",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Rumah di Lereng, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      }
+    ]
+  },
+  {
+    "slug": "galeri-cahaya",
+    "title": "Galeri Cahaya",
+    "number": "05",
+    "category": "Interior",
+    "year": 2025,
+    "location": "Surabaya",
+    "area": 420,
+    "role": "Interior",
+    "summary": "Galeri seni dengan cahaya alami yang disaring lewat langit-langit berlapis.",
+    "text": "Karya seni butuh cahaya yang tenang. Kami menyaring cahaya siang lewat tiga lapis kisi, sehingga dinding tetap terang tanpa silau di mata pengunjung.",
+    "featured": 3,
+    "cover": {
+      "src": "img/projects/galeri-cahaya/01",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Galeri Cahaya, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+    },
+    "photos": [
+      {
+        "src": "img/projects/galeri-cahaya/01",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Galeri Cahaya, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/galeri-cahaya/02",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Galeri Cahaya, foto 2: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      },
+      {
+        "src": "img/projects/galeri-cahaya/03",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Galeri Cahaya, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+      },
+      {
+        "src": "img/projects/galeri-cahaya/04",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Galeri Cahaya, foto 4: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+      },
+      {
+        "src": "img/projects/galeri-cahaya/05",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Galeri Cahaya, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/galeri-cahaya/06",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Galeri Cahaya, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      }
+    ]
+  },
+  {
+    "slug": "apartemen-kenanga",
+    "title": "Apartemen Kenanga",
+    "number": "06",
+    "category": "Interior",
+    "year": 2025,
+    "location": "Jakarta",
+    "area": 96,
+    "role": "Renovasi interior",
+    "summary": "Renovasi apartemen tua: dinding dibuka, cahaya masuk, lantai kayu diganti.",
+    "text": "Apartemen ini gelap dan terpotong-potong. Kami membuka dua dinding, mengganti lantai dengan kayu jati bekas, dan menyatukan dapur dengan ruang tengah. Geser untuk melihat sebelum dan sesudah.",
+    "featured": -1,
+    "cover": {
+      "src": "img/projects/apartemen-kenanga/01",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Apartemen Kenanga, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+    },
+    "photos": [
+      {
+        "src": "img/projects/apartemen-kenanga/01",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Apartemen Kenanga, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/apartemen-kenanga/02",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Apartemen Kenanga, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/apartemen-kenanga/03",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Apartemen Kenanga, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+      },
+      {
+        "src": "img/projects/apartemen-kenanga/04",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Apartemen Kenanga, foto 4: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/apartemen-kenanga/05",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Apartemen Kenanga, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+      },
+      {
+        "src": "img/projects/apartemen-kenanga/06",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Apartemen Kenanga, foto 6: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      }
+    ],
+    "compare": {
+      "before": {
+        "src": "img/projects/apartemen-kenanga/before",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Apartemen Kenanga sebelum renovasi: ruang gelap dan terbagi dinding"
+      },
+      "after": {
+        "src": "img/projects/apartemen-kenanga/after",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Apartemen Kenanga sesudah renovasi: ruang terbuka, lantai kayu, cahaya masuk"
+      }
+    }
+  },
+  {
+    "slug": "toko-roti-tanah",
+    "title": "Toko Roti Tanah",
+    "number": "07",
+    "category": "Komersial",
+    "year": 2023,
+    "location": "Semarang",
+    "area": 88,
+    "role": "Arsitektur dan interior",
+    "summary": "Toko roti kecil dengan dinding tanah dan oven yang terlihat dari jalan.",
+    "text": "Oven adalah pertunjukannya, jadi kami menaruhnya di jendela depan. Dinding tanah dipadatkan setempat dan dibiarkan berwarna asli.",
+    "featured": -1,
+    "cover": {
+      "src": "img/projects/toko-roti-tanah/01",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Toko Roti Tanah, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+    },
+    "photos": [
+      {
+        "src": "img/projects/toko-roti-tanah/01",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Toko Roti Tanah, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      },
+      {
+        "src": "img/projects/toko-roti-tanah/02",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Toko Roti Tanah, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/toko-roti-tanah/03",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Toko Roti Tanah, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+      },
+      {
+        "src": "img/projects/toko-roti-tanah/04",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Toko Roti Tanah, foto 4: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/toko-roti-tanah/05",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Toko Roti Tanah, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+      },
+      {
+        "src": "img/projects/toko-roti-tanah/06",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Toko Roti Tanah, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      }
+    ]
+  },
+  {
+    "slug": "rumah-halaman",
+    "title": "Rumah Halaman",
+    "number": "08",
+    "category": "Rumah",
+    "year": 2022,
+    "location": "Depok",
+    "area": 180,
+    "role": "Arsitektur",
+    "summary": "Rumah satu lantai yang mengelilingi halaman berumput untuk empat generasi.",
+    "text": "Empat generasi tinggal di satu atap. Kami memberi mereka halaman bersama dan kamar masing-masing yang menghadap ke sana, supaya bisa bersama tanpa saling mengganggu.",
+    "featured": -1,
+    "cover": {
+      "src": "img/projects/rumah-halaman/01",
+      "w": 1920,
+      "h": 1080,
+      "alt": "Rumah Halaman, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+    },
+    "photos": [
+      {
+        "src": "img/projects/rumah-halaman/01",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Rumah Halaman, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      },
+      {
+        "src": "img/projects/rumah-halaman/02",
+        "w": 1920,
+        "h": 1080,
+        "alt": "Rumah Halaman, foto 2: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      },
+      {
+        "src": "img/projects/rumah-halaman/03",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Rumah Halaman, foto 3: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      },
+      {
+        "src": "img/projects/rumah-halaman/04",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Rumah Halaman, foto 4: Detail dinding dengan bayangan diagonal dan panel kayu"
+      },
+      {
+        "src": "img/projects/rumah-halaman/05",
+        "w": 1920,
+        "h": 2400,
+        "alt": "Rumah Halaman, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+      },
+      {
+        "src": "img/projects/rumah-halaman/06",
+        "w": 1920,
+        "h": 1920,
+        "alt": "Rumah Halaman, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      }
+    ]
+  }
+]

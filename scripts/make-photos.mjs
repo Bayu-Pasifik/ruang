@@ -127,7 +127,7 @@ async function render(name, dir, scene, ratioKey, palette, seed, mono = false) {
     if (mono) img = img.modulate({ saturation: 0.25, brightness: 0.82 });
     await img.webp({ quality: 74 }).toFile(`public/img/${dir}/${name}-${w}.webp`);
   }
-  return { name, w: 1920, h: Math.round(1920 / ratio), ratio: ratioKey };
+  return { name, w: 1920, h: Math.round(1920 / ratio), ratio: ratioKey, scene };
 }
 
 // Rencana foto: urutan scene dan rasio per proyek.

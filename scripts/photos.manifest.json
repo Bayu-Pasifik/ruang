@@ -4,37 +4,43 @@
    "name": "01",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "facade"
   },
   {
    "name": "02",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "03",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "detail"
   },
   {
    "name": "04",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "courtyard"
   },
   {
    "name": "05",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "stairs"
   },
   {
    "name": "06",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "interior"
   }
  ],
  "kantor-lantai-9": [
@@ -42,37 +48,43 @@
    "name": "01",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "facade"
   },
   {
    "name": "02",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "interior"
   },
   {
    "name": "03",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "stairs"
   },
   {
    "name": "04",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "detail"
   },
   {
    "name": "05",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "06",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "courtyard"
   }
  ],
  "paviliun-kopi": [
@@ -80,37 +92,43 @@
    "name": "01",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "courtyard"
   },
   {
    "name": "02",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "03",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "detail"
   },
   {
    "name": "04",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "facade"
   },
   {
    "name": "05",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "interior"
   },
   {
    "name": "06",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "stairs"
   }
  ],
  "rumah-di-lereng": [
@@ -118,37 +136,43 @@
    "name": "01",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "facade"
   },
   {
    "name": "02",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "courtyard"
   },
   {
    "name": "03",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "04",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "stairs"
   },
   {
    "name": "05",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "detail"
   },
   {
    "name": "06",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "interior"
   }
  ],
  "galeri-cahaya": [
@@ -156,37 +180,43 @@
    "name": "01",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "interior"
   },
   {
    "name": "02",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "facade"
   },
   {
    "name": "03",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "detail"
   },
   {
    "name": "04",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "stairs"
   },
   {
    "name": "05",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "06",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "courtyard"
   }
  ],
  "apartemen-kenanga": [
@@ -194,37 +224,43 @@
    "name": "01",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "interior"
   },
   {
    "name": "02",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "03",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "detail"
   },
   {
    "name": "04",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "interior"
   },
   {
    "name": "05",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "stairs"
   },
   {
    "name": "06",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "facade"
   }
  ],
  "toko-roti-tanah": [
@@ -232,37 +268,43 @@
    "name": "01",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "facade"
   },
   {
    "name": "02",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "03",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "detail"
   },
   {
    "name": "04",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "interior"
   },
   {
    "name": "05",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "stairs"
   },
   {
    "name": "06",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "courtyard"
   }
  ],
  "rumah-halaman": [
@@ -270,75 +312,87 @@
    "name": "01",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "courtyard"
   },
   {
    "name": "02",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "facade"
   },
   {
    "name": "03",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "04",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "detail"
   },
   {
    "name": "05",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "stairs"
   },
   {
    "name": "06",
    "w": 1920,
    "h": 1920,
-   "ratio": "1:1"
+   "ratio": "1:1",
+   "scene": "interior"
   }
  ],
  "apartemen-kenanga-before": {
   "name": "before",
   "w": 1920,
   "h": 1080,
-  "ratio": "16:9"
+  "ratio": "16:9",
+  "scene": "interior"
  },
  "apartemen-kenanga-after": {
   "name": "after",
   "w": 1920,
   "h": 1080,
-  "ratio": "16:9"
+  "ratio": "16:9",
+  "scene": "interior"
  },
  "team": [
   {
    "name": "laras",
    "w": 1920,
    "h": 2560,
-   "ratio": "3:4"
+   "ratio": "3:4",
+   "scene": "detail"
   },
   {
    "name": "dimas",
    "w": 1920,
    "h": 2560,
-   "ratio": "3:4"
+   "ratio": "3:4",
+   "scene": "stairs"
   },
   {
    "name": "sekar",
    "w": 1920,
    "h": 2560,
-   "ratio": "3:4"
+   "ratio": "3:4",
+   "scene": "interior"
   },
   {
    "name": "bayu",
    "w": 1920,
    "h": 2560,
-   "ratio": "3:4"
+   "ratio": "3:4",
+   "scene": "detail"
   }
  ],
  "about": [
@@ -346,19 +400,22 @@
    "name": "studio",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "interior"
   },
   {
    "name": "maket",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "detail"
   },
   {
    "name": "lapangan",
    "w": 1920,
    "h": 1080,
-   "ratio": "16:9"
+   "ratio": "16:9",
+   "scene": "courtyard"
   }
  ],
  "hero": [
@@ -366,7 +423,8 @@
    "name": "hero",
    "w": 1920,
    "h": 2400,
-   "ratio": "4:5"
+   "ratio": "4:5",
+   "scene": "facade"
   }
  ]
 }
