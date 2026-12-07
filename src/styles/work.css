@@ -1,0 +1,27 @@
+/* Indeks karya */
+.filters { display: flex; flex-wrap: wrap; gap: var(--s-4); margin-top: var(--s-5); }
+.filters__btn {
+  padding: var(--s-2) 0;
+  color: var(--ink-2);
+  background: linear-gradient(var(--clay), var(--clay)) 0 100% / 0 1px no-repeat;
+  transition: background-size var(--dur-s) var(--ease-out), color var(--dur-s);
+}
+.filters__btn:hover { color: var(--ink); }
+.filters__btn[aria-pressed='true'] { color: var(--ink); background-size: 100% 1px; }
+
+.works { border-top: 1px solid var(--line); margin-bottom: var(--section); }
+.row { border-bottom: 1px solid var(--line); }
+.row__link {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  align-items: center;
+  column-gap: var(--s-3);
+  min-height: 120px;
+  padding-block: var(--s-3);
+}
+.row__title { grid-column: 2; }
+.row__meta { grid-column: 2; color: var(--ink-2); }
+@media (min-width: 900px) {
+  .row__link { grid-template-columns: 6rem 1fr 10rem; }
+  .row__meta { grid-column: 3; text-align: right; }
+}
