@@ -29,7 +29,7 @@ Selesai bila: halaman uji menampilkan semua gaya tipografi dan warna sesuai DESI
 - [x] T2.2 Scroll halus Lenis terhubung ke ScrollTrigger. (1)
 - [x] T2.3 Navigasi atas dengan `sliding-nav-indicator`. (1)
 - [x] T2.4 Menu layar penuh untuk mobile (`menu-fullscreen-overlay`). (1,5)
-- [ ] T2.5 Bar progres scroll. (0,5)
+- [x] T2.5 Bar progres scroll. (0,5)
 - [ ] T2.6 Transisi halaman: tirai + reset scroll + dukungan tombol back. (1)
 
 Selesai bila: pindah antar halaman kosong terasa mulus di desktop dan mobile.
