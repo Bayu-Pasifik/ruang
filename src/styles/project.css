@@ -6,3 +6,12 @@
 .pj-info { row-gap: var(--s-5); }
 .pj-facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4) var(--gutter); align-content: start; margin: 0; }
 .pj-fact dd { margin: 0; font-size: var(--fs-body-l); }
+
+/* Galeri irisan */
+.gallery__stage { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
+@media (min-width: 900px) { .gallery__stage { aspect-ratio: 16 / 9; } }
+.gallery__base, .gallery__slices { position: absolute; inset: 0; }
+.slice { position: absolute; top: 0; bottom: 0; overflow: hidden; clip-path: inset(100% 0 0 0); }
+.slice__inner { position: absolute; top: 0; bottom: 0; }
+.gallery__bar { display: flex; justify-content: space-between; align-items: center; padding-top: var(--s-3); }
+.gallery__btns { display: flex; gap: var(--s-4); }

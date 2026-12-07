@@ -60,7 +60,7 @@ Selesai bila: beranda berjalan penuh di 390px dan 1280px tanpa error di konsol.
 - [x] T5.2 Pratinjau foto yang mengikuti kursor (`hover-preview-list`). (2)
 - [x] T5.3 Versi mobile indeks: kartu bergambar tanpa hover. (1)
 - [x] T5.4 Halaman detail: sampul dengan `circle-reveal`, blok data proyek. (2)
-- [ ] T5.5 Galeri dengan `image-slice-transition`. (1,5)
+- [x] T5.5 Galeri dengan `image-slice-transition`. (1,5)
 - [ ] T5.6 `before-after-slider` untuk proyek renovasi, termasuk dukungan keyboard. (0,5)
 - [ ] T5.7 Navigasi ke proyek berikutnya. (0)
 
