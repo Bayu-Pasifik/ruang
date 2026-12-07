@@ -2,6 +2,7 @@ import WordHighlight from '@/effects/WordHighlight.jsx';
 import HorizontalScroll from '@/effects/HorizontalScroll.jsx';
 import projects from '@/data/projects.json';
 import Counter from '@/effects/Counter.jsx';
+import Magnetic from '@/effects/Magnetic.jsx';
 import SplitLines from '@/effects/SplitLines.jsx';
 import Parallax from '@/effects/Parallax.jsx';
 import Img from '@/components/Img.jsx';
@@ -72,6 +73,16 @@ export default function Home() {
             </div>
           ))}
         </dl>
+      </section>
+
+      <section className="cta section container grid" aria-labelledby="cta-title">
+        <h2 id="cta-title" className="display-l col-1-8">Punya lahan, atau ruang yang ingin <em>ditata ulang?</em></h2>
+        <div className="cta__side col-10-12">
+          <p className="body muted">Ceritakan kebutuhan dan anggaran Anda. Kami balas dalam dua hari kerja.</p>
+          <Magnetic>
+            <TLink to="/kontak" className="btn" data-cursor="Tulis">Hubungi kami</TLink>
+          </Magnetic>
+        </div>
       </section>
     </main>
   );

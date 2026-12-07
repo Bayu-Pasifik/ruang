@@ -52,3 +52,7 @@
 @media (min-width: 900px) {
   .stats__item { grid-column: span 4; }
 }
+
+/* Ajakan kontak */
+.cta { row-gap: var(--s-5); align-items: end; }
+.cta__side { display: flex; flex-direction: column; gap: var(--s-4); align-items: flex-start; }
