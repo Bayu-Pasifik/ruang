@@ -1,16 +1,45 @@
-import { Link } from 'react-router-dom';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import SlidingNav from '@/effects/SlidingNav.jsx';
+import MenuOverlay from '@/effects/MenuOverlay.jsx';
 import { nav, site } from '@/data/site.js';
 
 export default function Header() {
+  const [open, setOpen] = useState(false);
+  const btn = useRef(null);
+  const { pathname } = useLocation();
+  const close = useCallback(() => setOpen(false), []);
+
+  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    if (!open) btn.current?.focus({ preventScroll: true });
+  }, [open]);
+
+  const items = [{ to: '/', label: 'Beranda' }, ...nav];
+
   return (
-    <header className="header">
-      <div className="header__inner container">
-        <Link to="/" className="header__logo" aria-label={`${site.name}, beranda`}>
-          <em>{site.name}</em>
-        </Link>
-        <SlidingNav items={nav} className="header__nav" linkClass="header__link label" />
-      </div>
-    </header>
+    <>
+      <header className="header">
+        <div className="header__inner container">
+          <Link to="/" className="header__logo" aria-label={`${site.name}, beranda`}>
+            <em>{site.name}</em>
+          </Link>
+          <SlidingNav items={nav} className="header__nav" linkClass="header__link label" />
+          <button
+            ref={btn}
+            type="button"
+            className="header__menu label"
+            aria-expanded={open}
+            aria-controls="menu-overlay"
+            onClick={() => setOpen(true)}
+          >
+            Menu
+          </button>
+        </div>
+      </header>
+      <MenuOverlay open={open} onClose={close} items={items}>
+        <p className="menu__foot label container">{site.email}</p>
+      </MenuOverlay>
+    </>
   );
 }

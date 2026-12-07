@@ -40,3 +40,26 @@
 /* Isi halaman */
 main { padding-top: var(--header-h); min-height: 100vh; }
 .page-head { padding-block: var(--s-7) var(--s-6); }
+
+/* Menu mobile */
+.header__menu { padding: var(--s-2) 0; }
+.header__nav { display: none; }
+@media (min-width: 900px) {
+  .header__nav { display: flex; }
+  .header__menu { display: none; }
+}
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.menu__top { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; flex: none; }
+.menu__list { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: var(--s-3); }
+.menu__row { overflow: hidden; padding-bottom: 0.1em; }
+.menu__link { display: flex; align-items: baseline; gap: var(--s-3); }
+.menu__num { width: 2em; }
+.menu__foot { padding-block: var(--s-4); color: rgba(241, 238, 232, 0.6); }
+.menu__close { padding: var(--s-2) 0; }
