@@ -45,7 +45,7 @@ Selesai bila: semua foto tampil tanpa lompatan layout.
 
 ## Fase 4: Beranda (9 jam)
 
-- [ ] T4.1 Preloader dengan hitungan dan tirai. Hanya tampil sekali per sesi. (1,5)
+- [x] T4.1 Preloader dengan hitungan dan tirai. Hanya tampil sekali per sesi. (1,5)
 - [ ] T4.2 Hero: judul `split-lines-mask-reveal`, foto `parallax-gambar-dalam-bingkai`. (2)
 - [ ] T4.3 Pernyataan studio dengan `word-highlight-on-scroll`. (1)
 - [ ] T4.4 Galeri horizontal ter-pin untuk 5 karya pilihan. Fallback vertikal di layar sempit. (3)
