@@ -100,7 +100,7 @@ Selesai bila: Performance ≥ 90, Accessibility ≥ 95 di semua halaman.
 
 - [x] T10.1 SEO: judul, deskripsi, Open Graph, `sitemap.xml`, `robots.txt`. (1)
 - [x] T10.2 README: tujuan, stack, cara menjalankan, atribusi foto, catatan bahwa konten fiktif. (1)
-- [ ] T10.3 Push ke GitHub dan verifikasi deploy di GitHub Pages, termasuk muat ulang di rute dalam. (1)
+- [x] T10.3 Push ke GitHub dan verifikasi deploy di GitHub Pages, termasuk muat ulang di rute dalam. (1)
 
 Catatan: GitHub Pages tidak mendukung rute SPA langsung. Gunakan `HashRouter` atau salin `index.html` menjadi `404.html`. Putuskan di T0.4.
 

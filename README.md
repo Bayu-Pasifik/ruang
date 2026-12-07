@@ -72,17 +72,18 @@ Tambahan kecil dari DESIGN.md: `Magnetic.jsx` (tombol "Hubungi kami") dan `Scram
 
 ## Hasil ukur
 
-Lighthouse mobile pada build produksi (simulasi Slow 4G, lokal):
+Lighthouse mobile pada situs yang sudah live di GitHub Pages (simulasi Slow 4G):
 
-| Halaman | Performance | Accessibility | Best Practices |
-|---|---|---|---|
-| Beranda | 97 | 96 → 100 setelah perbaikan `aria-label` | 96 |
-| Karya | 92 | 100 | 96 |
-| Detail karya | 97 | 100 | 96 |
-| Tentang | 93 | 100 | 96 |
-| Kontak | 97 | 100 | 96 |
+| Halaman | Performance | Accessibility | Best Practices | SEO | LCP |
+|---|---|---|---|---|---|
+| Beranda | 90 | 100 | 100 | 100 | 2,2 s |
+| Karya | 90 | 100 | 100 | 100 | 2,0 s |
+| Detail karya (Rumah Teduh) | 91 | 100 | 100 | 100 | 2,2 s |
+| Detail karya (Apartemen Kenanga) | 90 | 100 | 100 | 100 | 2,3 s |
+| Tentang | 94 | 100 | 100 | 100 | 1,7 s |
+| Kontak | 91 | 100 | 100 | 100 | 2,1 s |
 
-JS awal sekitar 144 kB (gzip); tiap halaman dimuat lewat `import()` terpisah.
+Skor Performance berada tepat di atas target 90 dan bisa bergeser beberapa poin antar-pengukuran. 39 kombinasi rute dan lebar layar lolos  terhadap situs live. JS awal sekitar 144 kB (gzip); tiap halaman dimuat lewat `import()` terpisah.
 
 Uji perangkat: emulasi iPhone dan Pixel lolos. **Belum diuji di perangkat fisik** (iOS Safari, Android Chrome).
 
