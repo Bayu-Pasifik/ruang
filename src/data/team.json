@@ -1,0 +1,6 @@
+[
+  { "name": "Laras Wulandari", "role": "Arsitek utama, pendiri", "photo": { "src": "img/team/laras", "w": 1920, "h": 2560, "alt": "Potret ilustrasi Laras Wulandari: dinding bergaris diagonal dan panel kayu" } },
+  { "name": "Dimas Prakoso", "role": "Arsitek, struktur dan detail", "photo": { "src": "img/team/dimas", "w": 1920, "h": 2560, "alt": "Potret ilustrasi Dimas Prakoso: tangga bertingkat dari beton dan kayu" } },
+  { "name": "Sekar Ayu", "role": "Desainer interior", "photo": { "src": "img/team/sekar", "w": 1920, "h": 2560, "alt": "Potret ilustrasi Sekar Ayu: ruang dalam dengan jendela tinggi" } },
+  { "name": "Bayu Santosa", "role": "Manajer proyek", "photo": { "src": "img/team/bayu", "w": 1920, "h": 2560, "alt": "Potret ilustrasi Bayu Santosa: dinding bayangan diagonal dan panel kayu" } }
+]

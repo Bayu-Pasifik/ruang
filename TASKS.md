@@ -38,7 +38,7 @@ Selesai bila: pindah antar halaman kosong terasa mulus di desktop dan mobile.
 
 - [x] T3.1 Kumpulkan dan kompres foto. Format WebP, tiga ukuran (640, 1280, 1920). (2)
 - [x] T3.2 Tulis `projects.json`: 8 proyek, kategori, data, daftar foto, teks alternatif. (1)
-- [ ] T3.3 Tulis `team.json` dan `awards.json`. (0,5)
+- [x] T3.3 Tulis `team.json` dan `awards.json`. (0,5)
 - [ ] T3.4 Komponen gambar responsif dengan `srcset`, lazy load, dan rasio tetap agar tidak ada lompatan layout. (0,5)
 
 Selesai bila: semua foto tampil tanpa lompatan layout.
