@@ -33,6 +33,11 @@ export function PageTransition({ children }) {
 
   const open = useCallback(() => {
     scrollToTop();
+    const main = document.getElementById('main');
+    if (main) {
+      main.setAttribute('tabindex', '-1');
+      main.focus({ preventScroll: true });
+    }
     ScrollTrigger.refresh();
     if (reduced()) {
       gsap.set(curtain.current, { yPercent: 100 });

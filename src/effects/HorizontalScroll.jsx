@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import { gsap, useGSAP, reduced } from './gsap.js';
+import { getLenis } from './smoothScroll.js';
 
 // horizontal-scroll-pinned: di layar lebar panel bergeser ke samping; di layar sempit tetap vertikal.
 export default function HorizontalScroll({ children, className = '' }) {
@@ -15,7 +16,7 @@ export default function HorizontalScroll({ children, className = '' }) {
         const t = track.current;
         el.classList.add('is-horizontal');
         const dist = () => Math.max(0, t.scrollWidth - window.innerWidth);
-        gsap.to(t, {
+        const tween = gsap.to(t, {
           x: () => -dist(),
           ease: 'none',
           scrollTrigger: {
@@ -28,7 +29,26 @@ export default function HorizontalScroll({ children, className = '' }) {
             anticipatePin: 1,
           },
         });
-        return () => el.classList.remove('is-horizontal');
+        // Fokus keyboard pada kartu di luar layar: gulir halaman sampai kartu terlihat.
+        const onFocus = (e) => {
+          const st = tween.scrollTrigger;
+          const item = e.target.closest('.card, .selected__intro');
+          if (!st || !item) return;
+          const max = Math.max(1, dist());
+          const want = Math.min(max, Math.max(0, item.getBoundingClientRect().left - t.getBoundingClientRect().left - parseFloat(getComputedStyle(t).paddingLeft)));
+          const y = st.start + (want / max) * (st.end - st.start);
+          const lenis = getLenis();
+          if (lenis) lenis.scrollTo(y, { immediate: true, force: true });
+          else window.scrollTo(0, y);
+        };
+        const noScroll = () => (el.scrollLeft = 0);
+        el.addEventListener('scroll', noScroll);
+        t.addEventListener('focusin', onFocus);
+        return () => {
+          t.removeEventListener('focusin', onFocus);
+          el.removeEventListener('scroll', noScroll);
+          el.classList.remove('is-horizontal');
+        };
       });
       return () => mm.revert();
     },

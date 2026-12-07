@@ -82,7 +82,7 @@ Selesai bila: 8 halaman detail bisa dibuka dari indeks dan dari URL langsung.
 ## Fase 8: Aksesibilitas dan performa (6 jam)
 
 - [x] T8.1 Uji `prefers-reduced-motion` di semua 17 efek. Ganti dengan fade atau matikan. (1,5)
-- [ ] T8.2 Audit keyboard: urutan fokus, menu, galeri, slider. (1)
+- [x] T8.2 Audit keyboard: urutan fokus, menu, galeri, slider. (1)
 - [ ] T8.3 Audit kontras dan teks alternatif. (0,5)
 - [ ] T8.4 Lighthouse mobile pada semua halaman. Perbaiki sampai target tercapai. (2)
 - [ ] T8.5 Pecah bundel per rute (lazy import) dan periksa ukuran JS awal. (1)
