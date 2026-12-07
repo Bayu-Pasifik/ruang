@@ -69,7 +69,7 @@ Selesai bila: 8 halaman detail bisa dibuka dari indeks dan dari URL langsung.
 ## Fase 6: Tentang dan Kontak (5 jam)
 
 - [x] T6.1 Halaman Tentang dengan `layered-parallax`. (2)
-- [ ] T6.2 Kartu tim dengan `tilt-card-3d`. (1)
+- [x] T6.2 Kartu tim dengan `tilt-card-3d`. (1)
 - [ ] T6.3 Daftar penghargaan. (0,5)
 - [ ] T6.4 Halaman Kontak dan formulir dengan validasi dasar. (1,5)
 

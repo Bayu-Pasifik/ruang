@@ -11,3 +11,10 @@
   .about-text--b { grid-column: 8 / 13; grid-row: 3; padding-top: var(--s-7); }
 }
 .about-wide__frame { width: 100%; aspect-ratio: 16 / 9; max-height: 80svh; }
+
+/* Tim */
+.about-h { margin-bottom: var(--s-5); }
+.team { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-5) var(--gutter); }
+@media (min-width: 900px) { .team { grid-template-columns: repeat(4, 1fr); } }
+.member__frame { position: relative; aspect-ratio: 3 / 4; overflow: hidden; }
+.member__name { margin-top: var(--s-3); }

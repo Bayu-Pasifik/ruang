@@ -1,6 +1,8 @@
 import SplitLines from '@/effects/SplitLines.jsx';
 import LayeredParallax from '@/effects/LayeredParallax.jsx';
 import Parallax from '@/effects/Parallax.jsx';
+import TiltCard from '@/effects/TiltCard.jsx';
+import team from '@/data/team.json';
 import Img from '@/components/Img.jsx';
 
 const photo = (name, w, h, alt) => ({ src: `img/about/${name}`, w, h, alt });
@@ -41,6 +43,21 @@ export default function About() {
         <Parallax className="about-wide__frame ph" amount={10}>
           <Img photo={lapangan} sizes="100vw" fill />
         </Parallax>
+      </section>
+
+      <section className="container section" aria-labelledby="team-title">
+        <h2 id="team-title" className="display-m about-h">Tim</h2>
+        <ul className="team">
+          {team.map((m) => (
+            <li key={m.name}>
+              <TiltCard className="member">
+                <div className="member__frame ph"><Img photo={m.photo} sizes="(min-width: 900px) 22vw, 45vw" fill /></div>
+                <p className="body member__name">{m.name}</p>
+                <p className="label muted">{m.role}</p>
+              </TiltCard>
+            </li>
+          ))}
+        </ul>
       </section>
     </main>
   );
