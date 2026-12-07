@@ -1,0 +1,14 @@
+/* Kursor khusus: hanya aktif di perangkat dengan mouse. */
+.cursor, .cursor__label { display: none; }
+html.has-cursor .cursor, html.has-cursor .cursor__label {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  pointer-events: none;
+}
+.cursor { width: 12px; height: 12px; border-radius: 50%; background: var(--ink); will-change: transform; }
+.cursor__label { color: var(--paper); white-space: nowrap; font-size: 0.6875rem; will-change: transform; }
+html.has-cursor, html.has-cursor a, html.has-cursor button, html.has-cursor [role='slider'] { cursor: none; }
+html.has-cursor input, html.has-cursor textarea { cursor: text; }

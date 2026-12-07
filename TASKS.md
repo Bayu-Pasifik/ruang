@@ -75,7 +75,7 @@ Selesai bila: 8 halaman detail bisa dibuka dari indeks dan dari URL langsung.
 
 ## Fase 7: Kursor khusus (3 jam)
 
-- [ ] T7.1 `custom-cursor-dengan-label` dengan label berubah per konteks. (2)
+- [x] T7.1 `custom-cursor-dengan-label` dengan label berubah per konteks. (2)
 - [ ] T7.2 `cursor-blend-mode` di atas foto. (0,5)
 - [ ] T7.3 Matikan seluruh kursor khusus di perangkat sentuh (`pointer: coarse`). (0,5)
 
