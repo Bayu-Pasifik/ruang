@@ -91,7 +91,7 @@ Selesai bila: Performance ≥ 90, Accessibility ≥ 95 di semua halaman.
 
 ## Fase 9: Uji lintas perangkat (3 jam)
 
-- [ ] T9.1 Playwright: semua rute dimuat tanpa error di 390px, 768px, 1280px. (1,5)
+- [x] T9.1 Playwright: semua rute dimuat tanpa error di 390px, 768px, 1280px. (1,5)
 - [ ] T9.2 Uji manual di iOS Safari dan Android Chrome, khusus galeri horizontal dan transisi halaman. (1)
 - [ ] T9.3 Perbaiki temuan. (0,5)
 
