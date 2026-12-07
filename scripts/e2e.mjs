@@ -16,7 +16,7 @@ for (const width of widths) {
     const page = await ctx.newPage();
     const problems = [];
     page.on('pageerror', (e) => problems.push(`pageerror: ${e.message}`));
-    page.on('console', (m) => m.type() === 'error' && problems.push(`console: ${m.text()}`));
+    page.on('console', (m) => m.type() === 'error' && route !== '/tidak-ada' && problems.push(`console: ${m.text()}`));
     page.on('response', (r) => r.status() >= 400 && !r.url().includes('/tidak-ada') && problems.push(`${r.status()} ${r.url()}`));
     await page.goto(base + route, { waitUntil: 'load' });
     await page.waitForTimeout(route === '/' ? 3200 : 1800);

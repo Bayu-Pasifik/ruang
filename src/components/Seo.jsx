@@ -10,7 +10,8 @@ const setMeta = (selector, attr, value) => {
 export default function Seo({ title, description = DEFAULT_DESCRIPTION, path = '', image }) {
   useEffect(() => {
     const full = title ? `${title} · ${SITE_NAME}` : DEFAULT_TITLE;
-    const url = SITE_URL + path.replace(/^\//, '');
+    const clean = path.replace(/^\/|\/$/g, '');
+    const url = SITE_URL + clean + (clean ? '/' : '');
     document.title = full;
     setMeta('meta[name="description"]', 'content', description);
     setMeta('meta[property="og:title"]', 'content', full);

@@ -88,6 +88,6 @@ Uji perangkat: emulasi iPhone dan Pixel lolos. **Belum diuji di perangkat fisik*
 
 ## Deploy
 
-Workflow `.github/workflows/pages.yml` membangun dan menerbitkan ke GitHub Pages dengan `base: '/ruang/'`. GitHub Pages tidak punya rute SPA, jadi build menyalin `index.html` menjadi `404.html`; muat ulang di rute dalam tetap berjalan, meski server membalas status 404 pada kunjungan langsung ke rute dalam.
+Workflow `.github/workflows/pages.yml` membangun dan menerbitkan ke GitHub Pages dengan `base: '/ruang/'`. GitHub Pages tidak punya rute SPA. Build membuat `index.html` sendiri untuk setiap rute yang dikenal (status 200, baik untuk SEO) dan menyalin `index.html` menjadi `404.html` untuk rute lain, sehingga muat ulang di rute dalam tetap berjalan.
 
 Rute `/gaya` adalah halaman uji gaya untuk pengembangan.
