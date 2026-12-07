@@ -1,0 +1,30 @@
+/* Fokus keyboard: jelas, hanya untuk keyboard */
+:focus { outline: none; }
+:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 3px;
+}
+.section--night :focus-visible { outline-color: var(--paper); }
+
+.skip-link {
+  position: fixed;
+  top: var(--s-2);
+  left: var(--s-2);
+  z-index: 1000;
+  padding: var(--s-2) var(--s-3);
+  background: var(--ink);
+  color: var(--paper);
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+
+/* Reduced motion: tidak ada transisi panjang, tidak ada scroll halus bawaan */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

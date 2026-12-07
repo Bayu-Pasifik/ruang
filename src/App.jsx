@@ -1,3 +1,10 @@
+import { Route, Routes } from 'react-router-dom';
+import Styleguide from '@/pages/Styleguide.jsx';
+
 export default function App() {
-  return <main />;
+  return (
+    <Routes>
+      <Route path="*" element={<Styleguide />} />
+    </Routes>
+  );
 }
