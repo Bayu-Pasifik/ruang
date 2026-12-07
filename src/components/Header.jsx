@@ -12,8 +12,11 @@ export default function Header() {
   const close = useCallback(() => setOpen(false), []);
 
   useEffect(() => setOpen(false), [pathname]);
+  const wasOpen = useRef(false);
   useEffect(() => {
-    if (!open) btn.current?.focus({ preventScroll: true });
+    // kembalikan fokus ke tombol Menu hanya setelah menu ditutup
+    if (wasOpen.current && !open) btn.current?.focus({ preventScroll: true });
+    wasOpen.current = open;
   }, [open]);
 
   const items = [{ to: '/', label: 'Beranda' }, ...nav];
