@@ -1,0 +1,55 @@
+:root {
+  /* Warna: beton, plester, kayu */
+  --paper: #f1eee8;
+  --paper-2: #e7e2d9;
+  --ink: #1b1a18;
+  --ink-2: #5c5850;
+  --line: #c9c3b7;
+  --clay: #b4552d;
+  --night: #14130f;
+
+  /* Jenis huruf */
+  --font-display: 'Instrument Serif', 'Times New Roman', serif;
+  --font-body: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Skala tipografi (desktop ke mobile) */
+  --fs-display-xl: clamp(3.5rem, 2rem + 6.5vw, 9rem);
+  --fs-display-l: clamp(2.5rem, 1.5rem + 4.2vw, 5.5rem);
+  --fs-display-m: clamp(1.75rem, 1.2rem + 2.2vw, 3rem);
+  --fs-body-l: clamp(1.125rem, 0.9rem + 0.9vw, 1.5rem);
+  --fs-body: 1rem;
+  --fs-label: 0.75rem;
+
+  /* Jarak */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 16px;
+  --s-4: 24px;
+  --s-5: 40px;
+  --s-6: 64px;
+  --s-7: 104px;
+  --s-8: 168px;
+  --section: var(--s-7);
+
+  /* Grid */
+  --margin: 20px;
+  --gutter: 16px;
+  --header-h: 72px;
+
+  /* Gerak */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --dur-s: 300ms;
+  --dur-m: 700ms;
+  --dur-l: 1100ms;
+  --stagger: 60ms;
+}
+
+@media (min-width: 900px) {
+  :root {
+    --margin: 48px;
+    --gutter: 24px;
+    --section: var(--s-8);
+  }
+}

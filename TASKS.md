@@ -16,7 +16,7 @@ Selesai bila: `npm run dev` menampilkan halaman kosong dan `npm run build` lolos
 
 ## Fase 1: Fondasi desain (4 jam)
 
-- [ ] T1.1 Tulis token desain di `src/styles/tokens.css` sesuai DESIGN.md: warna, jenis huruf, jarak, easing, durasi. (1,5)
+- [x] T1.1 Tulis token desain di `src/styles/tokens.css` sesuai DESIGN.md: warna, jenis huruf, jarak, easing, durasi. (1,5)
 - [ ] T1.2 Pasang font (self-host, `font-display: swap`). (0,5)
 - [ ] T1.3 Gaya dasar: reset, tipografi, grid 12 kolom, utilitas. (1)
 - [ ] T1.4 Aturan global `prefers-reduced-motion` dan fokus keyboard. (1)
