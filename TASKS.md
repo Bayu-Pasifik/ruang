@@ -49,7 +49,7 @@ Selesai bila: semua foto tampil tanpa lompatan layout.
 - [x] T4.2 Hero: judul `split-lines-mask-reveal`, foto `parallax-gambar-dalam-bingkai`. (2)
 - [x] T4.3 Pernyataan studio dengan `word-highlight-on-scroll`. (1)
 - [x] T4.4 Galeri horizontal ter-pin untuk 5 karya pilihan. Fallback vertikal di layar sempit. (3)
-- [ ] T4.5 Bagian angka dengan `counter`. (0,5)
+- [x] T4.5 Bagian angka dengan `counter`. (0,5)
 - [ ] T4.6 Ajakan kontak. (1)
 
 Selesai bila: beranda berjalan penuh di 390px dan 1280px tanpa error di konsol.

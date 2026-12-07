@@ -1,6 +1,7 @@
 import WordHighlight from '@/effects/WordHighlight.jsx';
 import HorizontalScroll from '@/effects/HorizontalScroll.jsx';
 import projects from '@/data/projects.json';
+import Counter from '@/effects/Counter.jsx';
 import SplitLines from '@/effects/SplitLines.jsx';
 import Parallax from '@/effects/Parallax.jsx';
 import Img from '@/components/Img.jsx';
@@ -8,6 +9,12 @@ import { TLink } from '@/effects/PageTransition.jsx';
 import { heroPhoto } from '@/data/home.js';
 
 const featured = projects.filter((p) => p.featured >= 0).sort((a, b) => a.featured - b.featured);
+
+const stats = [
+  { label: 'Proyek selesai', value: 64, suffix: '' },
+  { label: 'Berdiri sejak', value: 2014, suffix: '' },
+  { label: 'Penghargaan', value: 3, suffix: '' },
+];
 
 export default function Home() {
   return (
@@ -54,6 +61,17 @@ export default function Home() {
             </TLink>
           ))}
         </HorizontalScroll>
+      </section>
+
+      <section className="section stats container" aria-label="Angka studio">
+        <dl className="stats__row grid">
+          {stats.map((s) => (
+            <div key={s.label} className="stats__item">
+              <dt className="label muted">{s.label}</dt>
+              <dd className="display-xl"><Counter value={s.value} suffix={s.suffix} /></dd>
+            </div>
+          ))}
+        </dl>
       </section>
     </main>
   );

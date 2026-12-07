@@ -45,3 +45,10 @@
 .hscroll.is-horizontal .card { width: min(30vw, 440px); flex: none; }
 .hscroll.is-horizontal .card:nth-child(even) { margin-top: var(--s-7); }
 .hscroll.is-horizontal .card:nth-child(odd) { margin-top: calc(var(--s-6) * -1); }
+
+/* Angka studio */
+.stats__row { border-top: 1px solid var(--line); padding-top: var(--s-4); row-gap: var(--s-5); margin: 0; }
+.stats__item dd { margin: 0; font-variant-numeric: tabular-nums; }
+@media (min-width: 900px) {
+  .stats__item { grid-column: span 4; }
+}
