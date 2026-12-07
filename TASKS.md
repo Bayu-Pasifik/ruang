@@ -10,7 +10,7 @@ Total estimasi: sekitar 52 jam.
 - [x] T0.2 Pasang dependensi: `gsap`, `lenis`, `react-router-dom`. (0,5)
 - [x] T0.3 Salin hanya kode demo yang diperlukan dari Motion Lab (17 efek) ke `src/effects/`. Jangan salin yang tidak dipakai. (1)
 - [x] T0.4 Atur struktur folder, alias impor, dan skrip build. (0,5)
-- [ ] T0.5 Siapkan repo GitHub dan workflow GitHub Pages (`base: '/ruang/'`). (0,5)
+- [x] T0.5 Siapkan repo GitHub dan workflow GitHub Pages (`base: '/ruang/'`). (0,5)
 
 Selesai bila: `npm run dev` menampilkan halaman kosong dan `npm run build` lolos.
 
