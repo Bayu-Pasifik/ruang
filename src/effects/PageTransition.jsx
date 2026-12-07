@@ -2,6 +2,7 @@ import { createContext, forwardRef, useCallback, useContext, useEffect, useLayou
 import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { gsap, ScrollTrigger, reduced } from './gsap.js';
 import { setReady } from './ready.js';
+import { preloadRoute } from '@/pages/lazy.js';
 import { lockScroll, scrollToTop } from './smoothScroll.js';
 
 // page-transition-curtain + route-transition-react:
@@ -70,7 +71,9 @@ export function PageTransition({ children }) {
       busy.current = true;
       setReady(false);
       lockScroll(true);
+      const loading = preloadRoute(to).catch(() => {});
       if (!reduced()) await cover();
+      await loading;
       await new Promise((resolve) => {
         pending.current = resolve;
         navigate(to);

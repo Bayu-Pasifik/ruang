@@ -85,7 +85,7 @@ Selesai bila: 8 halaman detail bisa dibuka dari indeks dan dari URL langsung.
 - [x] T8.2 Audit keyboard: urutan fokus, menu, galeri, slider. (1)
 - [x] T8.3 Audit kontras dan teks alternatif. (0,5)
 - [x] T8.4 Lighthouse mobile pada semua halaman. Perbaiki sampai target tercapai. (2)
-- [ ] T8.5 Pecah bundel per rute (lazy import) dan periksa ukuran JS awal. (1)
+- [x] T8.5 Pecah bundel per rute (lazy import) dan periksa ukuran JS awal. (1)
 
 Selesai bila: Performance ≥ 90, Accessibility ≥ 95 di semua halaman.
 
