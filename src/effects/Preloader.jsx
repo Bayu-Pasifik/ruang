@@ -26,13 +26,13 @@ export default function Preloader() {
       const tl = gsap.timeline({ onComplete: () => { lockScroll(false); setDone(true); } });
       tl.to(state, {
         n: 100,
-        duration: 1.6,
+        duration: 1.1,
         ease: 'power2.inOut',
         onUpdate: () => (num.current.textContent = String(Math.round(state.n)).padStart(3, '0')),
       })
-        .to('.preloader__meta', { opacity: 0, duration: 0.3 }, '+=0.15')
-        .to(root.current, { yPercent: -100, duration: 1.1, ease: 'power4.inOut' })
-        .call(() => setReady(true), null, '-=0.7');
+        .to('.preloader__meta', { opacity: 0, duration: 0.3 }, '+=0.1')
+        .to(root.current, { yPercent: -100, duration: 0.95, ease: 'power4.inOut' })
+        .call(() => setReady(true), null, '-=0.6');
       return () => tl.kill();
     },
     { scope: root, dependencies: [done] },

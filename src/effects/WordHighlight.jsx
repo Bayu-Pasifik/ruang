@@ -15,7 +15,7 @@ export default function WordHighlight({ children, className = '', as: Tag = 'p' 
       let split;
       let tween;
       const run = () => {
-        split = SplitText.create(el, { type: 'words', wordsClass: 'hl-word' });
+        split = SplitText.create(el, { type: 'words', wordsClass: 'hl-word', aria: 'none' });
         gsap.set(split.words, { color: dim });
         tween = gsap.to(split.words, {
           color: lit,
