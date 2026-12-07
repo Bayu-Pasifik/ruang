@@ -106,7 +106,7 @@ Catatan: GitHub Pages tidak mendukung rute SPA langsung. Gunakan `HashRouter` at
 
 ## Fase 11: Opsional
 
-- [ ] Versi bahasa Inggris.
+- [x] Versi bahasa Inggris.
 - [x] Mode gelap.
 - [x] Animasi halaman 404.
 - [ ] Domain khusus.

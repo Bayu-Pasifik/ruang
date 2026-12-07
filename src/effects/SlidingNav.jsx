@@ -3,7 +3,7 @@ import { NavLink, useLocation } from 'react-router-dom';
 import { gsap, reduced } from './gsap.js';
 
 // sliding-nav-indicator: garis 1px --clay bergeser ke tautan yang di-hover atau aktif.
-export default function SlidingNav({ items, className = '', linkClass = '', as: Link = NavLink, onNavigate }) {
+export default function SlidingNav({ items, className = '', linkClass = '', as: Link = NavLink, onNavigate, label = 'Main' }) {
   const nav = useRef(null);
   const bar = useRef(null);
   const { pathname } = useLocation();
@@ -39,7 +39,7 @@ export default function SlidingNav({ items, className = '', linkClass = '', as: 
   }, [pathname, active]);
 
   return (
-    <nav ref={nav} className={className} aria-label="Utama" onPointerLeave={() => active(false)}>
+    <nav ref={nav} className={className} aria-label={label} onPointerLeave={() => active(false)}>
       {items.map((item) => (
         <Link
           key={item.to}

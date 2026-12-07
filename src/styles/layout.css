@@ -107,3 +107,4 @@ main { padding-top: var(--header-h); min-height: 100vh; }
 .header__inner { justify-content: flex-start; }
 .header__nav { margin-left: auto; }
 .header__tools { margin-left: var(--s-5); }
+.lang-toggle { padding: var(--s-2) 0; }

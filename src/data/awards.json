@@ -1,5 +1,29 @@
 [
-  { "year": 2025, "title": "Penghargaan Arsitektur Rumah Tropis (contoh)", "note": "Rumah Teduh, kategori hunian", "kind": "Penghargaan" },
-  { "year": 2024, "title": "Daftar Pendek Desain Interior Nusantara (contoh)", "note": "Kantor Lantai 9", "kind": "Penghargaan" },
-  { "year": 2024, "title": "Majalah Hunian Kota (contoh)", "note": "Profil studio dan Paviliun Kopi", "kind": "Publikasi" }
+  {
+    "year": 2025,
+    "title": "Penghargaan Arsitektur Rumah Tropis (contoh)",
+    "note": "Rumah Teduh, kategori hunian",
+    "kind": "Penghargaan",
+    "title_en": "Tropical Home Architecture Award (sample)",
+    "note_en": "Rumah Teduh, residential category",
+    "kind_en": "Award"
+  },
+  {
+    "year": 2024,
+    "title": "Daftar Pendek Desain Interior Nusantara (contoh)",
+    "note": "Kantor Lantai 9",
+    "kind": "Penghargaan",
+    "title_en": "Nusantara Interior Design Shortlist (sample)",
+    "note_en": "Kantor Lantai 9",
+    "kind_en": "Award"
+  },
+  {
+    "year": 2024,
+    "title": "Majalah Hunian Kota (contoh)",
+    "note": "Profil studio dan Paviliun Kopi",
+    "kind": "Publikasi",
+    "title_en": "City Living Magazine (sample)",
+    "note_en": "Studio profile and Paviliun Kopi",
+    "kind_en": "Publication"
+  }
 ]

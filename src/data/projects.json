@@ -10,49 +10,59 @@
     "role": "Arsitektur dan interior",
     "summary": "Rumah keluarga dengan halaman tengah yang menjaga udara tetap bergerak.",
     "text": "Lahan sempit di lereng utara kami baca sebagai halaman tengah. Semua ruang menghadap ke sana. Atap lebar menahan hujan dan panas, sementara dinding bata ekspos dibiarkan menua tanpa cat.",
+    "role_en": "Architecture and interior",
+    "summary_en": "A family house with a central courtyard that keeps the air moving.",
+    "text_en": "We read the narrow plot on the northern slope as a central courtyard. Every room faces it. A wide roof shields from rain and heat, while the exposed brick walls are left to age without paint.",
     "featured": 0,
     "cover": {
       "src": "img/projects/rumah-teduh/01",
       "w": 1920,
       "h": 1080,
-      "alt": "Rumah Teduh, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      "alt": "Rumah Teduh, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+      "alt_en": "Rumah Teduh, photo 1: Front view of the building with rhythmic window openings and trees in the yard"
     },
     "photos": [
       {
         "src": "img/projects/rumah-teduh/01",
         "w": 1920,
         "h": 1080,
-        "alt": "Rumah Teduh, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+        "alt": "Rumah Teduh, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+        "alt_en": "Rumah Teduh, photo 1: Front view of the building with rhythmic window openings and trees in the yard"
       },
       {
         "src": "img/projects/rumah-teduh/02",
         "w": 1920,
         "h": 2400,
-        "alt": "Rumah Teduh, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Rumah Teduh, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Rumah Teduh, photo 2: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/rumah-teduh/03",
         "w": 1920,
         "h": 1920,
-        "alt": "Rumah Teduh, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+        "alt": "Rumah Teduh, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu",
+        "alt_en": "Rumah Teduh, photo 3: Wall detail with diagonal shadows and a wooden panel"
       },
       {
         "src": "img/projects/rumah-teduh/04",
         "w": 1920,
         "h": 1080,
-        "alt": "Rumah Teduh, foto 4: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+        "alt": "Rumah Teduh, foto 4: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+        "alt_en": "Rumah Teduh, photo 4: Central courtyard with a single tree between two building masses and a timber canopy"
       },
       {
         "src": "img/projects/rumah-teduh/05",
         "w": 1920,
         "h": 2400,
-        "alt": "Rumah Teduh, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+        "alt": "Rumah Teduh, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas",
+        "alt_en": "Rumah Teduh, photo 5: Stepped stairs of concrete and wood rising to the upper floor"
       },
       {
         "src": "img/projects/rumah-teduh/06",
         "w": 1920,
         "h": 1920,
-        "alt": "Rumah Teduh, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Rumah Teduh, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Rumah Teduh, photo 6: Interior with tall windows, a wooden floor, and slanted daylight"
       }
     ]
   },
@@ -67,49 +77,59 @@
     "role": "Interior dan pengawasan",
     "summary": "Kantor konsultan dengan satu lantai terbuka dan sembilan ruang rapat kecil.",
     "text": "Klien meminta ruang kerja tanpa sekat. Kami menjawab dengan satu lantai terbuka, lalu menaruh ruang rapat sebagai kotak kayu yang berdiri sendiri. Akustik diselesaikan dengan panel felt di langit-langit.",
+    "role_en": "Interior and site supervision",
+    "summary_en": "A consultancy office with one open floor and nine small meeting rooms.",
+    "text_en": "The client asked for a workplace without partitions. We answered with one open floor, then placed the meeting rooms as free-standing timber boxes. Acoustics are handled with felt panels on the ceiling.",
     "featured": 1,
     "cover": {
       "src": "img/projects/kantor-lantai-9/01",
       "w": 1920,
       "h": 1080,
-      "alt": "Kantor Lantai 9, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      "alt": "Kantor Lantai 9, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+      "alt_en": "Kantor Lantai 9, photo 1: Front view of the building with rhythmic window openings and trees in the yard"
     },
     "photos": [
       {
         "src": "img/projects/kantor-lantai-9/01",
         "w": 1920,
         "h": 1080,
-        "alt": "Kantor Lantai 9, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+        "alt": "Kantor Lantai 9, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+        "alt_en": "Kantor Lantai 9, photo 1: Front view of the building with rhythmic window openings and trees in the yard"
       },
       {
         "src": "img/projects/kantor-lantai-9/02",
         "w": 1920,
         "h": 1080,
-        "alt": "Kantor Lantai 9, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Kantor Lantai 9, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Kantor Lantai 9, photo 2: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/kantor-lantai-9/03",
         "w": 1920,
         "h": 2400,
-        "alt": "Kantor Lantai 9, foto 3: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+        "alt": "Kantor Lantai 9, foto 3: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas",
+        "alt_en": "Kantor Lantai 9, photo 3: Stepped stairs of concrete and wood rising to the upper floor"
       },
       {
         "src": "img/projects/kantor-lantai-9/04",
         "w": 1920,
         "h": 1920,
-        "alt": "Kantor Lantai 9, foto 4: Detail dinding dengan bayangan diagonal dan panel kayu"
+        "alt": "Kantor Lantai 9, foto 4: Detail dinding dengan bayangan diagonal dan panel kayu",
+        "alt_en": "Kantor Lantai 9, photo 4: Wall detail with diagonal shadows and a wooden panel"
       },
       {
         "src": "img/projects/kantor-lantai-9/05",
         "w": 1920,
         "h": 2400,
-        "alt": "Kantor Lantai 9, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Kantor Lantai 9, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Kantor Lantai 9, photo 5: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/kantor-lantai-9/06",
         "w": 1920,
         "h": 1080,
-        "alt": "Kantor Lantai 9, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+        "alt": "Kantor Lantai 9, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+        "alt_en": "Kantor Lantai 9, photo 6: Central courtyard with a single tree between two building masses and a timber canopy"
       }
     ]
   },
@@ -124,49 +144,59 @@
     "role": "Arsitektur",
     "summary": "Kedai kopi satu lantai dari bata merah dengan kanopi kayu panjang.",
     "text": "Bata merah dari pengrajin setempat membentuk dua dinding panjang. Di antaranya ada ruang terbuka dengan satu pohon yang sudah ada sebelum kami datang, dan kami menjaganya.",
+    "role_en": "Architecture",
+    "summary_en": "A single-storey coffee shop of red brick with a long timber canopy.",
+    "text_en": "Red brick from local makers forms two long walls. Between them is an open space with a tree that was there before we arrived, and we kept it.",
     "featured": 2,
     "cover": {
       "src": "img/projects/paviliun-kopi/01",
       "w": 1920,
       "h": 1080,
-      "alt": "Paviliun Kopi, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      "alt": "Paviliun Kopi, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+      "alt_en": "Paviliun Kopi, photo 1: Central courtyard with a single tree between two building masses and a timber canopy"
     },
     "photos": [
       {
         "src": "img/projects/paviliun-kopi/01",
         "w": 1920,
         "h": 1080,
-        "alt": "Paviliun Kopi, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+        "alt": "Paviliun Kopi, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+        "alt_en": "Paviliun Kopi, photo 1: Central courtyard with a single tree between two building masses and a timber canopy"
       },
       {
         "src": "img/projects/paviliun-kopi/02",
         "w": 1920,
         "h": 2400,
-        "alt": "Paviliun Kopi, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Paviliun Kopi, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Paviliun Kopi, photo 2: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/paviliun-kopi/03",
         "w": 1920,
         "h": 1920,
-        "alt": "Paviliun Kopi, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+        "alt": "Paviliun Kopi, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu",
+        "alt_en": "Paviliun Kopi, photo 3: Wall detail with diagonal shadows and a wooden panel"
       },
       {
         "src": "img/projects/paviliun-kopi/04",
         "w": 1920,
         "h": 1080,
-        "alt": "Paviliun Kopi, foto 4: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+        "alt": "Paviliun Kopi, foto 4: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+        "alt_en": "Paviliun Kopi, photo 4: Front view of the building with rhythmic window openings and trees in the yard"
       },
       {
         "src": "img/projects/paviliun-kopi/05",
         "w": 1920,
         "h": 1920,
-        "alt": "Paviliun Kopi, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Paviliun Kopi, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Paviliun Kopi, photo 5: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/paviliun-kopi/06",
         "w": 1920,
         "h": 2400,
-        "alt": "Paviliun Kopi, foto 6: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+        "alt": "Paviliun Kopi, foto 6: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas",
+        "alt_en": "Paviliun Kopi, photo 6: Stepped stairs of concrete and wood rising to the upper floor"
       }
     ]
   },
@@ -181,49 +211,59 @@
     "role": "Arsitektur dan lanskap",
     "summary": "Rumah bertingkat yang mengikuti kontur tanah, dengan taman di tiga level.",
     "text": "Rumah ini tidak meratakan tanah. Lantai mengikuti kontur, tangga menjadi tulang punggung, dan setiap level punya taman kecil sendiri.",
+    "role_en": "Architecture and landscape",
+    "summary_en": "A multi-level house that follows the contour of the land, with gardens on three levels.",
+    "text_en": "This house does not flatten the land. The floors follow the contour, the stairs become the spine, and each level has a small garden of its own.",
     "featured": 4,
     "cover": {
       "src": "img/projects/rumah-di-lereng/01",
       "w": 1920,
       "h": 1080,
-      "alt": "Rumah di Lereng, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      "alt": "Rumah di Lereng, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+      "alt_en": "Rumah di Lereng, photo 1: Front view of the building with rhythmic window openings and trees in the yard"
     },
     "photos": [
       {
         "src": "img/projects/rumah-di-lereng/01",
         "w": 1920,
         "h": 1080,
-        "alt": "Rumah di Lereng, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+        "alt": "Rumah di Lereng, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+        "alt_en": "Rumah di Lereng, photo 1: Front view of the building with rhythmic window openings and trees in the yard"
       },
       {
         "src": "img/projects/rumah-di-lereng/02",
         "w": 1920,
         "h": 1080,
-        "alt": "Rumah di Lereng, foto 2: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+        "alt": "Rumah di Lereng, foto 2: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+        "alt_en": "Rumah di Lereng, photo 2: Central courtyard with a single tree between two building masses and a timber canopy"
       },
       {
         "src": "img/projects/rumah-di-lereng/03",
         "w": 1920,
         "h": 2400,
-        "alt": "Rumah di Lereng, foto 3: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Rumah di Lereng, foto 3: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Rumah di Lereng, photo 3: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/rumah-di-lereng/04",
         "w": 1920,
         "h": 2400,
-        "alt": "Rumah di Lereng, foto 4: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+        "alt": "Rumah di Lereng, foto 4: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas",
+        "alt_en": "Rumah di Lereng, photo 4: Stepped stairs of concrete and wood rising to the upper floor"
       },
       {
         "src": "img/projects/rumah-di-lereng/05",
         "w": 1920,
         "h": 1920,
-        "alt": "Rumah di Lereng, foto 5: Detail dinding dengan bayangan diagonal dan panel kayu"
+        "alt": "Rumah di Lereng, foto 5: Detail dinding dengan bayangan diagonal dan panel kayu",
+        "alt_en": "Rumah di Lereng, photo 5: Wall detail with diagonal shadows and a wooden panel"
       },
       {
         "src": "img/projects/rumah-di-lereng/06",
         "w": 1920,
         "h": 1080,
-        "alt": "Rumah di Lereng, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Rumah di Lereng, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Rumah di Lereng, photo 6: Interior with tall windows, a wooden floor, and slanted daylight"
       }
     ]
   },
@@ -238,49 +278,59 @@
     "role": "Interior",
     "summary": "Galeri seni dengan cahaya alami yang disaring lewat langit-langit berlapis.",
     "text": "Karya seni butuh cahaya yang tenang. Kami menyaring cahaya siang lewat tiga lapis kisi, sehingga dinding tetap terang tanpa silau di mata pengunjung.",
+    "role_en": "Interior",
+    "summary_en": "An art gallery where natural light is filtered through a layered ceiling.",
+    "text_en": "Art needs calm light. We filter daylight through three layers of lattice, so the walls stay bright without glare in the eyes of visitors.",
     "featured": 3,
     "cover": {
       "src": "img/projects/galeri-cahaya/01",
       "w": 1920,
       "h": 1080,
-      "alt": "Galeri Cahaya, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      "alt": "Galeri Cahaya, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+      "alt_en": "Galeri Cahaya, photo 1: Interior with tall windows, a wooden floor, and slanted daylight"
     },
     "photos": [
       {
         "src": "img/projects/galeri-cahaya/01",
         "w": 1920,
         "h": 1080,
-        "alt": "Galeri Cahaya, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Galeri Cahaya, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Galeri Cahaya, photo 1: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/galeri-cahaya/02",
         "w": 1920,
         "h": 1080,
-        "alt": "Galeri Cahaya, foto 2: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+        "alt": "Galeri Cahaya, foto 2: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+        "alt_en": "Galeri Cahaya, photo 2: Front view of the building with rhythmic window openings and trees in the yard"
       },
       {
         "src": "img/projects/galeri-cahaya/03",
         "w": 1920,
         "h": 1920,
-        "alt": "Galeri Cahaya, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+        "alt": "Galeri Cahaya, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu",
+        "alt_en": "Galeri Cahaya, photo 3: Wall detail with diagonal shadows and a wooden panel"
       },
       {
         "src": "img/projects/galeri-cahaya/04",
         "w": 1920,
         "h": 2400,
-        "alt": "Galeri Cahaya, foto 4: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+        "alt": "Galeri Cahaya, foto 4: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas",
+        "alt_en": "Galeri Cahaya, photo 4: Stepped stairs of concrete and wood rising to the upper floor"
       },
       {
         "src": "img/projects/galeri-cahaya/05",
         "w": 1920,
         "h": 2400,
-        "alt": "Galeri Cahaya, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Galeri Cahaya, foto 5: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Galeri Cahaya, photo 5: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/galeri-cahaya/06",
         "w": 1920,
         "h": 1080,
-        "alt": "Galeri Cahaya, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+        "alt": "Galeri Cahaya, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+        "alt_en": "Galeri Cahaya, photo 6: Central courtyard with a single tree between two building masses and a timber canopy"
       }
     ]
   },
@@ -295,49 +345,59 @@
     "role": "Renovasi interior",
     "summary": "Renovasi apartemen tua: dinding dibuka, cahaya masuk, lantai kayu diganti.",
     "text": "Apartemen ini gelap dan terpotong-potong. Kami membuka dua dinding, mengganti lantai dengan kayu jati bekas, dan menyatukan dapur dengan ruang tengah. Geser untuk melihat sebelum dan sesudah.",
+    "role_en": "Interior renovation",
+    "summary_en": "Renovation of an old apartment: walls opened up, light let in, the floor replaced with timber.",
+    "text_en": "The apartment was dark and chopped up. We opened two walls, replaced the floor with reclaimed teak, and joined the kitchen with the main room. Drag the slider to see before and after.",
     "featured": -1,
     "cover": {
       "src": "img/projects/apartemen-kenanga/01",
       "w": 1920,
       "h": 1080,
-      "alt": "Apartemen Kenanga, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+      "alt": "Apartemen Kenanga, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+      "alt_en": "Apartemen Kenanga, photo 1: Interior with tall windows, a wooden floor, and slanted daylight"
     },
     "photos": [
       {
         "src": "img/projects/apartemen-kenanga/01",
         "w": 1920,
         "h": 1080,
-        "alt": "Apartemen Kenanga, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Apartemen Kenanga, foto 1: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Apartemen Kenanga, photo 1: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/apartemen-kenanga/02",
         "w": 1920,
         "h": 2400,
-        "alt": "Apartemen Kenanga, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Apartemen Kenanga, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Apartemen Kenanga, photo 2: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/apartemen-kenanga/03",
         "w": 1920,
         "h": 1920,
-        "alt": "Apartemen Kenanga, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+        "alt": "Apartemen Kenanga, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu",
+        "alt_en": "Apartemen Kenanga, photo 3: Wall detail with diagonal shadows and a wooden panel"
       },
       {
         "src": "img/projects/apartemen-kenanga/04",
         "w": 1920,
         "h": 1920,
-        "alt": "Apartemen Kenanga, foto 4: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Apartemen Kenanga, foto 4: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Apartemen Kenanga, photo 4: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/apartemen-kenanga/05",
         "w": 1920,
         "h": 2400,
-        "alt": "Apartemen Kenanga, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+        "alt": "Apartemen Kenanga, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas",
+        "alt_en": "Apartemen Kenanga, photo 5: Stepped stairs of concrete and wood rising to the upper floor"
       },
       {
         "src": "img/projects/apartemen-kenanga/06",
         "w": 1920,
         "h": 1080,
-        "alt": "Apartemen Kenanga, foto 6: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+        "alt": "Apartemen Kenanga, foto 6: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+        "alt_en": "Apartemen Kenanga, photo 6: Front view of the building with rhythmic window openings and trees in the yard"
       }
     ],
     "compare": {
@@ -345,13 +405,15 @@
         "src": "img/projects/apartemen-kenanga/before",
         "w": 1920,
         "h": 1080,
-        "alt": "Apartemen Kenanga sebelum renovasi: ruang gelap dan terbagi dinding"
+        "alt": "Apartemen Kenanga sebelum renovasi: ruang gelap dan terbagi dinding",
+        "alt_en": "Apartemen Kenanga before renovation: a dark room divided by walls"
       },
       "after": {
         "src": "img/projects/apartemen-kenanga/after",
         "w": 1920,
         "h": 1080,
-        "alt": "Apartemen Kenanga sesudah renovasi: ruang terbuka, lantai kayu, cahaya masuk"
+        "alt": "Apartemen Kenanga sesudah renovasi: ruang terbuka, lantai kayu, cahaya masuk",
+        "alt_en": "Apartemen Kenanga after renovation: an open room, timber floor, light coming in"
       }
     }
   },
@@ -366,49 +428,59 @@
     "role": "Arsitektur dan interior",
     "summary": "Toko roti kecil dengan dinding tanah dan oven yang terlihat dari jalan.",
     "text": "Oven adalah pertunjukannya, jadi kami menaruhnya di jendela depan. Dinding tanah dipadatkan setempat dan dibiarkan berwarna asli.",
+    "role_en": "Architecture and interior",
+    "summary_en": "A small bakery with earthen walls and an oven visible from the street.",
+    "text_en": "The oven is the show, so we put it in the front window. The earth walls were rammed in place and left in their natural color.",
     "featured": -1,
     "cover": {
       "src": "img/projects/toko-roti-tanah/01",
       "w": 1920,
       "h": 1080,
-      "alt": "Toko Roti Tanah, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+      "alt": "Toko Roti Tanah, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+      "alt_en": "Toko Roti Tanah, photo 1: Front view of the building with rhythmic window openings and trees in the yard"
     },
     "photos": [
       {
         "src": "img/projects/toko-roti-tanah/01",
         "w": 1920,
         "h": 1080,
-        "alt": "Toko Roti Tanah, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+        "alt": "Toko Roti Tanah, foto 1: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+        "alt_en": "Toko Roti Tanah, photo 1: Front view of the building with rhythmic window openings and trees in the yard"
       },
       {
         "src": "img/projects/toko-roti-tanah/02",
         "w": 1920,
         "h": 2400,
-        "alt": "Toko Roti Tanah, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Toko Roti Tanah, foto 2: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Toko Roti Tanah, photo 2: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/toko-roti-tanah/03",
         "w": 1920,
         "h": 1920,
-        "alt": "Toko Roti Tanah, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu"
+        "alt": "Toko Roti Tanah, foto 3: Detail dinding dengan bayangan diagonal dan panel kayu",
+        "alt_en": "Toko Roti Tanah, photo 3: Wall detail with diagonal shadows and a wooden panel"
       },
       {
         "src": "img/projects/toko-roti-tanah/04",
         "w": 1920,
         "h": 1080,
-        "alt": "Toko Roti Tanah, foto 4: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Toko Roti Tanah, foto 4: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Toko Roti Tanah, photo 4: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/toko-roti-tanah/05",
         "w": 1920,
         "h": 2400,
-        "alt": "Toko Roti Tanah, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+        "alt": "Toko Roti Tanah, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas",
+        "alt_en": "Toko Roti Tanah, photo 5: Stepped stairs of concrete and wood rising to the upper floor"
       },
       {
         "src": "img/projects/toko-roti-tanah/06",
         "w": 1920,
         "h": 1080,
-        "alt": "Toko Roti Tanah, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+        "alt": "Toko Roti Tanah, foto 6: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+        "alt_en": "Toko Roti Tanah, photo 6: Central courtyard with a single tree between two building masses and a timber canopy"
       }
     ]
   },
@@ -423,49 +495,59 @@
     "role": "Arsitektur",
     "summary": "Rumah satu lantai yang mengelilingi halaman berumput untuk empat generasi.",
     "text": "Empat generasi tinggal di satu atap. Kami memberi mereka halaman bersama dan kamar masing-masing yang menghadap ke sana, supaya bisa bersama tanpa saling mengganggu.",
+    "role_en": "Architecture",
+    "summary_en": "A single-storey house around a lawn courtyard for four generations.",
+    "text_en": "Four generations live under one roof. We gave them a shared courtyard and private rooms that face it, so they can be together without getting in the way of one another.",
     "featured": -1,
     "cover": {
       "src": "img/projects/rumah-halaman/01",
       "w": 1920,
       "h": 1080,
-      "alt": "Rumah Halaman, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+      "alt": "Rumah Halaman, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+      "alt_en": "Rumah Halaman, photo 1: Central courtyard with a single tree between two building masses and a timber canopy"
     },
     "photos": [
       {
         "src": "img/projects/rumah-halaman/01",
         "w": 1920,
         "h": 1080,
-        "alt": "Rumah Halaman, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu"
+        "alt": "Rumah Halaman, foto 1: Halaman tengah dengan satu pohon di antara dua massa bangunan dan kanopi kayu",
+        "alt_en": "Rumah Halaman, photo 1: Central courtyard with a single tree between two building masses and a timber canopy"
       },
       {
         "src": "img/projects/rumah-halaman/02",
         "w": 1920,
         "h": 1080,
-        "alt": "Rumah Halaman, foto 2: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman"
+        "alt": "Rumah Halaman, foto 2: Tampak depan bangunan dengan bukaan jendela berirama dan pohon di halaman",
+        "alt_en": "Rumah Halaman, photo 2: Front view of the building with rhythmic window openings and trees in the yard"
       },
       {
         "src": "img/projects/rumah-halaman/03",
         "w": 1920,
         "h": 2400,
-        "alt": "Rumah Halaman, foto 3: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Rumah Halaman, foto 3: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Rumah Halaman, photo 3: Interior with tall windows, a wooden floor, and slanted daylight"
       },
       {
         "src": "img/projects/rumah-halaman/04",
         "w": 1920,
         "h": 1920,
-        "alt": "Rumah Halaman, foto 4: Detail dinding dengan bayangan diagonal dan panel kayu"
+        "alt": "Rumah Halaman, foto 4: Detail dinding dengan bayangan diagonal dan panel kayu",
+        "alt_en": "Rumah Halaman, photo 4: Wall detail with diagonal shadows and a wooden panel"
       },
       {
         "src": "img/projects/rumah-halaman/05",
         "w": 1920,
         "h": 2400,
-        "alt": "Rumah Halaman, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas"
+        "alt": "Rumah Halaman, foto 5: Tangga bertingkat dari beton dan kayu yang naik ke ruang atas",
+        "alt_en": "Rumah Halaman, photo 5: Stepped stairs of concrete and wood rising to the upper floor"
       },
       {
         "src": "img/projects/rumah-halaman/06",
         "w": 1920,
         "h": 1920,
-        "alt": "Rumah Halaman, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring"
+        "alt": "Rumah Halaman, foto 6: Ruang dalam dengan jendela tinggi, lantai kayu, dan cahaya siang yang masuk miring",
+        "alt_en": "Rumah Halaman, photo 6: Interior with tall windows, a wooden floor, and slanted daylight"
       }
     ]
   }

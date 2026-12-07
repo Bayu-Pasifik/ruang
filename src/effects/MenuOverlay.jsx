@@ -4,7 +4,7 @@ import { gsap, reduced } from './gsap.js';
 import { lockScroll } from './smoothScroll.js';
 
 // menu-fullscreen-overlay: tirai --night naik dari bawah, tautan masuk berurutan.
-export default function MenuOverlay({ open, onClose, items, as: LinkTag, children }) {
+export default function MenuOverlay({ open, onClose, items, as: LinkTag, children, label = 'Menu', closeLabel = 'Close' }) {
   const root = useRef(null);
   const first = useRef(true);
 
@@ -59,14 +59,14 @@ export default function MenuOverlay({ open, onClose, items, as: LinkTag, childre
       className="menu section--night"
       role="dialog"
       aria-modal="true"
-      aria-label="Menu"
+      aria-label={label}
       aria-hidden={!open}
       inert={!open}
       style={{ visibility: 'hidden' }}
     >
       <div className="menu__top container">
         <span className="header__logo"><em>Ruang</em></span>
-        <button type="button" className="label menu__close" onClick={onClose}>Tutup</button>
+        <button type="button" className="label menu__close" onClick={onClose}>{closeLabel}</button>
       </div>
       <ul className="menu__list container">
         {items.map((item, i) => (

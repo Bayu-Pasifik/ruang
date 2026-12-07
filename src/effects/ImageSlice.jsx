@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { useT } from '@/i18n/index.js';
 import { gsap, useGSAP, reduced } from './gsap.js';
 
 const SLICES = 6;
@@ -6,6 +7,7 @@ const SLICES = 6;
 // image-slice-transition: foto baru masuk sebagai irisan vertikal yang terbuka berurutan.
 // renderImage(photo) menghasilkan <img> yang mengisi bingkai.
 export default function ImageSlice({ photos, renderImage, label = 'Galeri foto' }) {
+  const t = useT();
   const [index, setIndex] = useState(0);
   const [pending, setPending] = useState(null);
   const stage = useRef(null);
@@ -54,7 +56,7 @@ export default function ImageSlice({ photos, renderImage, label = 'Galeri foto' 
 
   return (
     <div className="gallery" role="group" aria-roledescription="carousel" aria-label={label}>
-      <div ref={stage} className="gallery__stage ph" tabIndex={0} onKeyDown={onKey} data-cursor="Geser">
+      <div ref={stage} className="gallery__stage ph" tabIndex={0} onKeyDown={onKey} data-cursor={t('cursor.drag')}>
         <div className="gallery__base">{renderImage(photos[index])}</div>
         {pending !== null && (
           <div className="gallery__slices" aria-hidden="true">
@@ -73,8 +75,8 @@ export default function ImageSlice({ photos, renderImage, label = 'Galeri foto' 
           <span className="accent">{String(index + 1).padStart(2, '0')}</span> / {String(count).padStart(2, '0')}
         </p>
         <div className="gallery__btns">
-          <button type="button" className="label link" onClick={() => goTo(index - 1)} aria-label="Foto sebelumnya">Sebelumnya</button>
-          <button type="button" className="label link" onClick={() => goTo(index + 1)} aria-label="Foto berikutnya">Berikutnya</button>
+          <button type="button" className="label link" onClick={() => goTo(index - 1)} aria-label={t('gal.prevAria')}>{t('gal.prev')}</button>
+          <button type="button" className="label link" onClick={() => goTo(index + 1)} aria-label={t('gal.nextAria')}>{t('gal.next')}</button>
         </div>
       </div>
     </div>

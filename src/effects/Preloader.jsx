@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { useT } from '@/i18n/index.js';
 import { gsap, useGSAP, reduced } from './gsap.js';
 import { setReady } from './ready.js';
 import { lockScroll } from './smoothScroll.js';
@@ -10,6 +11,7 @@ const seen = () => {
 
 // preloader-counter-curtain: hitungan 0 sampai 100, lalu tirai terangkat. Sekali per sesi, dilewati bila reduced motion.
 export default function Preloader() {
+  const t = useT();
   const [done, setDone] = useState(() => reduced() || seen());
   const root = useRef(null);
   const num = useRef(null);
@@ -40,8 +42,8 @@ export default function Preloader() {
 
   if (done) return null;
   return (
-    <div ref={root} className="preloader section--night" role="status" aria-label="Memuat">
-      <p className="preloader__meta label">Ruang · studio arsitektur</p>
+    <div ref={root} className="preloader section--night" role="status" aria-label={t('preloader.loading')}>
+      <p className="preloader__meta label">{t('preloader.meta')}</p>
       <p className="preloader__num display-xl">
         <span ref={num}>000</span>
       </p>

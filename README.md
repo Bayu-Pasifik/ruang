@@ -63,6 +63,12 @@ Skrip e2e memakai `playwright-core`. Beri `CHROME_PATH` bila peramban bawaan bel
 
 Tambahan kecil dari DESIGN.md: `Magnetic.jsx` (tombol "Hubungi kami") dan `Scramble.jsx` (judul footer).
 
+## Bahasa dan tema
+
+- **Dua bahasa**: Indonesia dan Inggris. Tombol ID/EN di header; pilihan tersimpan, dan kunjungan pertama mengikuti bahasa peramban. Teks ada di  dan , data proyek memakai bidang .
+- **Mode gelap**: tombol di header, tersimpan, awalnya mengikuti preferensi sistem. Token di ; kontrasnya dicek oleh .
+- Halaman 404 memakai animasi denah yang digambar garis demi garis.
+
 ## Aksesibilitas dan gerak
 
 - `prefers-reduced-motion: reduce`: preloader dilewati, tirai dan mask diganti fade, parallax, pin horizontal, tilt, dan kursor khusus mati, Lenis mati. Galeri karya pilihan menjadi daftar vertikal.

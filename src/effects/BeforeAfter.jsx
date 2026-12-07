@@ -1,7 +1,10 @@
 import { useEffect, useRef } from 'react';
+import { useT } from '@/i18n/index.js';
 
 // before-after-slider: geser dengan jari, mouse, atau tombol panah. role="slider" nilai 0 sampai 100.
-export default function BeforeAfter({ before, after, label = 'Perbandingan sebelum dan sesudah' }) {
+export default function BeforeAfter({ before, after }) {
+  const t = useT();
+  const label = t('ba.label');
   const root = useRef(null);
   const handle = useRef(null);
   const knob = useRef(null);
@@ -13,7 +16,7 @@ export default function BeforeAfter({ before, after, label = 'Perbandingan sebel
     value.current = n;
     root.current.style.setProperty('--v', n);
     knob.current.setAttribute('aria-valuenow', String(Math.round(n)));
-    knob.current.setAttribute('aria-valuetext', `Sesudah terlihat ${Math.round(n)} persen`);
+    knob.current.setAttribute('aria-valuetext', t('ba.value', { n: Math.round(n) }));
   };
 
   useEffect(() => set(50), []);
@@ -38,7 +41,7 @@ export default function BeforeAfter({ before, after, label = 'Perbandingan sebel
       ref={root}
       className="ba ph"
       style={{ '--v': 50 }}
-      data-cursor="Geser"
+      data-cursor={t('cursor.drag')}
       onPointerDown={(e) => {
         dragging.current = true;
         e.currentTarget.setPointerCapture(e.pointerId);
@@ -51,8 +54,8 @@ export default function BeforeAfter({ before, after, label = 'Perbandingan sebel
     >
       <div className="ba__layer">{after}</div>
       <div className="ba__layer ba__before">{before}</div>
-      <span className="ba__tag ba__tag--l label">Sebelum</span>
-      <span className="ba__tag ba__tag--r label">Sesudah</span>
+      <span className="ba__tag ba__tag--l label">{t('ba.before')}</span>
+      <span className="ba__tag ba__tag--r label">{t('ba.after')}</span>
       <div ref={handle} className="ba__handle" aria-hidden="false">
         <span className="ba__line" />
         <span

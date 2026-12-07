@@ -1,3 +1,5 @@
+import { useT } from '@/i18n/index.js';
+
 const base = import.meta.env.BASE_URL;
 const WIDTHS = [640, 1280, 1920];
 
@@ -7,7 +9,9 @@ const srcSet = (src) => WIDTHS.map((w) => `${imgUrl(src, w)} ${w}w`).join(', ');
 // Gambar responsif: srcset, lazy load, rasio tetap dari width/height, latar placeholder.
 // fill: mengisi bingkai induk (object-fit: cover) tanpa mengubah layout.
 export default function Img({ photo, sizes = '100vw', priority = false, fill = false, className = '', style, ...rest }) {
-  const { src, w, h, alt } = photo;
+  const t = useT();
+  const { src, w, h } = photo;
+  const alt = t.field(photo, 'alt');
   const common = {
     src: imgUrl(src, 1280),
     srcSet: srcSet(src),

@@ -2,24 +2,26 @@ import Seo from '@/components/Seo.jsx';
 import { useState } from 'react';
 import SplitLines from '@/effects/SplitLines.jsx';
 import { site } from '@/data/site.js';
+import { useT } from '@/i18n/index.js';
 
 const emailOk = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 
-function validate(v) {
+function validate(v, t) {
   const e = {};
-  if (v.nama.trim().length < 2) e.nama = 'Tulis nama Anda, minimal 2 huruf.';
-  if (!emailOk(v.email.trim())) e.email = 'Tulis alamat email yang valid, misalnya nama@contoh.com.';
-  if (v.pesan.trim().length < 10) e.pesan = 'Ceritakan sedikit kebutuhan Anda, minimal 10 karakter.';
+  if (v.nama.trim().length < 2) e.nama = t('contact.err.name');
+  if (!emailOk(v.email.trim())) e.email = t('contact.err.email');
+  if (v.pesan.trim().length < 10) e.pesan = t('contact.err.message');
   return e;
 }
 
 const fields = [
-  { name: 'nama', label: 'Nama', type: 'text', autoComplete: 'name' },
-  { name: 'email', label: 'Email', type: 'email', autoComplete: 'email' },
-  { name: 'pesan', label: 'Pesan', type: 'textarea' },
+  { name: 'nama', labelKey: 'contact.name', type: 'text', autoComplete: 'name' },
+  { name: 'email', labelKey: 'contact.email', type: 'email', autoComplete: 'email' },
+  { name: 'pesan', labelKey: 'contact.message', type: 'textarea' },
 ];
 
 export default function Contact() {
+  const t = useT();
   const [values, setValues] = useState({ nama: '', email: '', pesan: '' });
   const [errors, setErrors] = useState({});
   const [sent, setSent] = useState(false);
@@ -32,7 +34,7 @@ export default function Contact() {
 
   const submit = (e) => {
     e.preventDefault();
-    const found = validate(values);
+    const found = validate(values, t);
     setErrors(found);
     setSent(false);
     const first = Object.keys(found)[0];
@@ -40,7 +42,7 @@ export default function Contact() {
       document.getElementById(`f-${first}`)?.focus();
       return;
     }
-    const subject = encodeURIComponent(`Pesan dari ${values.nama.trim()}`);
+    const subject = encodeURIComponent(t('contact.subject', { name: values.nama.trim() }));
     const body = encodeURIComponent(`${values.pesan.trim()}\n\n${values.nama.trim()}\n${values.email.trim()}`);
     window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`;
     setSent(true);
@@ -48,9 +50,9 @@ export default function Contact() {
 
   return (
     <main id="main">
-      <Seo title="Kontak" path="kontak" description="Hubungi Ruang untuk proyek rumah, komersial, atau interior. Alamat, jam kerja, dan formulir pesan." />
+      <Seo title={t('nav.contact')} path="kontak" description={t('seo.contact')} />
       <header className="container page-head">
-        <SplitLines as="h1" className="display-l">Mari <em>bicara</em>.</SplitLines>
+        <SplitLines key={t.lang} as="h1" className="display-l">{t('contact.title.a')} <em>{t('contact.title.em')}</em>.</SplitLines>
       </header>
 
       <div className="container grid contact">
@@ -68,7 +70,7 @@ export default function Contact() {
             };
             return (
               <div key={f.name} className={`field${err ? ' has-error' : ''}`}>
-                <label className="label field__label" htmlFor={common.id}>{f.label}</label>
+                <label className="label field__label" htmlFor={common.id}>{t(f.labelKey)}</label>
                 {f.type === 'textarea' ? (
                   <textarea rows={5} {...common} />
                 ) : (
@@ -78,30 +80,32 @@ export default function Contact() {
               </div>
             );
           })}
-          <button type="submit" className="btn">Kirim pesan</button>
+          <button type="submit" className="btn">{t('contact.send')}</button>
           <p className="body muted" role="status">
-            {sent && 'Aplikasi email Anda akan terbuka dengan pesan siap kirim. Jika tidak, tulis langsung ke ' + site.email + '.'}
+            {sent && t('contact.sent', { email: site.email })}
           </p>
         </form>
 
-        <aside className="contact__info col-9-12" aria-label="Informasi kontak">
+        <aside className="contact__info col-9-12" aria-label={t('contact.info')}>
           <div>
-            <p className="label muted">Studio</p>
-            <address className="body">{site.address.map((l) => <span key={l} className="contact__line">{l}</span>)}</address>
+            <p className="label muted">{t('contact.studio')}</p>
+            <address className="body"><span className="contact__line">{t('site.address1')}</span>
+              <span className="contact__line">{t('site.address2')}</span></address>
           </div>
           <div>
-            <p className="label muted">Jam kerja</p>
-            <p className="body">{site.hours.map((l) => <span key={l} className="contact__line">{l}</span>)}</p>
+            <p className="label muted">{t('contact.hours')}</p>
+            <p className="body"><span className="contact__line">{t('site.hours1')}</span>
+              <span className="contact__line">{t('site.hours2')}</span></p>
           </div>
           <div>
-            <p className="label muted">Langsung</p>
+            <p className="label muted">{t('contact.direct')}</p>
             <p className="body">
               <a className="link contact__line" href={`mailto:${site.email}`}>{site.email}</a>
               <a className="link contact__line" href={`tel:${site.phone.replace(/\s/g, '')}`}>{site.phone}</a>
             </p>
           </div>
           <div>
-            <p className="label muted">Sosial</p>
+            <p className="label muted">{t('contact.social')}</p>
             <ul className="body">
               {site.social.map((s) => (
                 <li key={s.label}><a className="link" href={s.href} target="_blank" rel="noreferrer">{s.label}</a></li>
