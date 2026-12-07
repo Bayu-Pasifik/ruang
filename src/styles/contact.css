@@ -1,0 +1,22 @@
+/* Kontak */
+.contact { row-gap: var(--s-6); padding-bottom: var(--section); }
+.form { display: grid; gap: var(--s-5); align-content: start; }
+.field { display: grid; gap: var(--s-1); }
+.field__input {
+  width: 100%;
+  padding: var(--s-2) 0 var(--s-3);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  font-size: var(--fs-body-l);
+  resize: vertical;
+  transition: border-color var(--dur-s) var(--ease-out);
+}
+.field__input:focus { outline: none; border-bottom-color: var(--clay); box-shadow: 0 1px 0 var(--clay); }
+.field.has-error .field__input { border-bottom-color: var(--clay); }
+.field__error { color: var(--clay); }
+.form .btn { justify-self: start; }
+.contact__info { display: grid; gap: var(--s-5); align-content: start; }
+.contact__info address { font-style: normal; }
+.contact__line { display: block; }
