@@ -98,7 +98,7 @@ Selesai bila: Performance ≥ 90, Accessibility ≥ 95 di semua halaman.
 
 ## Fase 10: Rilis (3 jam)
 
-- [ ] T10.1 SEO: judul, deskripsi, Open Graph, `sitemap.xml`, `robots.txt`. (1)
+- [x] T10.1 SEO: judul, deskripsi, Open Graph, `sitemap.xml`, `robots.txt`. (1)
 - [ ] T10.2 README: tujuan, stack, cara menjalankan, atribusi foto, catatan bahwa konten fiktif. (1)
 - [ ] T10.3 Push ke GitHub dan verifikasi deploy di GitHub Pages, termasuk muat ulang di rute dalam. (1)
 

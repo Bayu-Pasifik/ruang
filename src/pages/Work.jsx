@@ -1,3 +1,4 @@
+import Seo from '@/components/Seo.jsx';
 import { useRef, useState } from 'react';
 import SplitLines from '@/effects/SplitLines.jsx';
 import { TLink } from '@/effects/PageTransition.jsx';
@@ -23,6 +24,7 @@ export default function Work() {
 
   return (
     <main id="main" className="container">
+      <Seo title="Karya" path="karya" description="Delapan proyek Ruang: rumah, komersial, dan interior. Filter berdasarkan kategori dan lihat setiap proyek lebih dekat." />
       <header className="page-head">
         <SplitLines as="h1" className="display-l">Karya</SplitLines>
         <div className="filters" role="group" aria-label="Filter kategori">

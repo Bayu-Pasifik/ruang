@@ -1,3 +1,4 @@
+import Seo from '@/components/Seo.jsx';
 import { useState } from 'react';
 import SplitLines from '@/effects/SplitLines.jsx';
 import { site } from '@/data/site.js';
@@ -47,6 +48,7 @@ export default function Contact() {
 
   return (
     <main id="main">
+      <Seo title="Kontak" path="kontak" description="Hubungi Ruang untuk proyek rumah, komersial, atau interior. Alamat, jam kerja, dan formulir pesan." />
       <header className="container page-head">
         <SplitLines as="h1" className="display-l">Mari <em>bicara</em>.</SplitLines>
       </header>

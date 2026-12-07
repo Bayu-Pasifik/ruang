@@ -1,3 +1,4 @@
+import Seo from '@/components/Seo.jsx';
 import SplitLines from '@/effects/SplitLines.jsx';
 import LayeredParallax from '@/effects/LayeredParallax.jsx';
 import Parallax from '@/effects/Parallax.jsx';
@@ -14,6 +15,7 @@ const lapangan = photo('lapangan', 1920, 1080, 'Halaman tengah dengan satu pohon
 export default function About() {
   return (
     <main id="main">
+      <Seo title="Tentang" path="tentang" description="Studio kecil beranggotakan empat orang di Jakarta. Cerita, tim, dan penghargaan contoh Ruang." />
       <header className="container page-head grid">
         <p className="label muted col-1-8">Tentang</p>
         <SplitLines as="h1" className="display-l col-1-8">Studio kecil, <em>ruang</em> yang dipikirkan lama.</SplitLines>

@@ -1,3 +1,4 @@
+import Seo from '@/components/Seo.jsx';
 import WordHighlight from '@/effects/WordHighlight.jsx';
 import HorizontalScroll from '@/effects/HorizontalScroll.jsx';
 import projects from '@/data/projects.json';
@@ -20,6 +21,7 @@ const stats = [
 export default function Home() {
   return (
     <main id="main">
+      <Seo path="" />
       <section className="hero container grid" aria-labelledby="hero-title">
         <div className="hero__text">
           <p className="label muted hero__kicker">Studio arsitektur dan interior · Jakarta</p>

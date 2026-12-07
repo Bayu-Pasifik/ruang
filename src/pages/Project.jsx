@@ -1,3 +1,4 @@
+import Seo from '@/components/Seo.jsx';
 import { useParams } from 'react-router-dom';
 import SplitLines from '@/effects/SplitLines.jsx';
 import CircleReveal from '@/effects/CircleReveal.jsx';
@@ -24,6 +25,7 @@ export default function Project() {
 
   return (
     <main id="main" key={project.slug}>
+      <Seo title={project.title} path={`karya/${project.slug}`} description={project.summary} />
       <header className="container pj-head grid">
         <p className="label muted col-1-8">{project.number} · {project.category}</p>
         <SplitLines as="h1" className="display-xl pj-title col-1-8" delay={0.2}>{project.title}</SplitLines>
