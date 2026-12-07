@@ -7,7 +7,7 @@ Total estimasi: sekitar 52 jam.
 ## Fase 0: Persiapan (3 jam)
 
 - [x] T0.1 Buat folder project `ruang`, inisialisasi Vite + React. (0,5)
-- [ ] T0.2 Pasang dependensi: `gsap`, `lenis`, `react-router-dom`. (0,5)
+- [x] T0.2 Pasang dependensi: `gsap`, `lenis`, `react-router-dom`. (0,5)
 - [ ] T0.3 Salin hanya kode demo yang diperlukan dari Motion Lab (17 efek) ke `src/effects/`. Jangan salin yang tidak dipakai. (1)
 - [ ] T0.4 Atur struktur folder, alias impor, dan skrip build. (0,5)
 - [ ] T0.5 Siapkan repo GitHub dan workflow GitHub Pages (`base: '/ruang/'`). (0,5)
