@@ -20,3 +20,28 @@
   .statement__label { grid-column: 10 / 13; grid-row: 1; padding-top: var(--s-2); }
   .statement__text { grid-column: 1 / 9; grid-row: 1; }
 }
+
+/* Karya pilihan: galeri horizontal */
+.selected { overflow: clip; }
+.hscroll { padding: var(--s-7) 0; }
+.hscroll__track { display: flex; flex-direction: column; gap: var(--s-6); padding-inline: var(--margin); }
+.selected__intro { display: flex; flex-direction: column; gap: var(--s-3); }
+.selected__hint { color: rgba(241, 238, 232, 0.6); }
+.card { display: block; }
+.card__frame { position: relative; aspect-ratio: 4 / 5; overflow: hidden; }
+.card__meta { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-3); padding-top: var(--s-3); }
+.card__cat { color: rgba(241, 238, 232, 0.6); }
+
+.hscroll.is-horizontal { height: 100vh; padding: 0; display: flex; align-items: center; overflow: hidden; }
+.hscroll.is-horizontal .hscroll__track {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--s-6);
+  width: max-content;
+  padding-inline: var(--margin) 20vw;
+  will-change: transform;
+}
+.hscroll.is-horizontal .selected__intro { width: min(34vw, 520px); flex: none; }
+.hscroll.is-horizontal .card { width: min(30vw, 440px); flex: none; }
+.hscroll.is-horizontal .card:nth-child(even) { margin-top: var(--s-7); }
+.hscroll.is-horizontal .card:nth-child(odd) { margin-top: calc(var(--s-6) * -1); }
