@@ -1,9 +1,11 @@
 import { useRef } from 'react';
+import { useTheme } from './theme.js';
 import { gsap, SplitText, useGSAP, reduced } from './gsap.js';
 
 // word-highlight-on-scroll: kata menyala dari --ink-2 ke --ink saat di-scroll.
 export default function WordHighlight({ children, className = '', as: Tag = 'p' }) {
   const ref = useRef(null);
+  const theme = useTheme();
 
   useGSAP(
     () => {
@@ -31,7 +33,7 @@ export default function WordHighlight({ children, className = '', as: Tag = 'p' 
         split?.revert();
       };
     },
-    { scope: ref },
+    { scope: ref, dependencies: [theme] },
   );
 
   return (

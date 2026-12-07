@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { TLink } from '@/effects/PageTransition.jsx';
+import ThemeToggle from './ThemeToggle.jsx';
 import SlidingNav from '@/effects/SlidingNav.jsx';
 import MenuOverlay from '@/effects/MenuOverlay.jsx';
 import { nav, site } from '@/data/site.js';
@@ -29,6 +30,8 @@ export default function Header() {
             <em>{site.name}</em>
           </TLink>
           <SlidingNav as={TLink} items={nav} className="header__nav" linkClass="header__link label" />
+          <div className="header__tools">
+          <ThemeToggle />
           <button
             ref={btn}
             type="button"
@@ -39,6 +42,7 @@ export default function Header() {
           >
             Menu
           </button>
+          </div>
         </div>
       </header>
       <MenuOverlay as={TLink} open={open} onClose={close} items={items}>

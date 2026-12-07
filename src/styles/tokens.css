@@ -53,3 +53,15 @@
     --section: var(--s-8);
   }
 }
+
+/* Mode gelap: sama-sama hangat, bagian --night tetap lebih gelap dari latar */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #14130f;
+  --paper-2: #1d1b17;
+  --ink: #f1eee8;
+  --ink-2: #a8a398;
+  --line: #3a372f;
+  --clay: #d9794e;
+  --night: #0a0a08;
+}

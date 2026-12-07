@@ -21,6 +21,16 @@ const pairs = [
   ['line / paper (garis dekoratif)', rgb.line, rgb.paper, 1.4],
   ['ink / paper-2', rgb.ink, rgb.paper2, 4.5],
 ];
+// Mode gelap
+const D = { paper: '#14130f', paper2: '#1d1b17', ink: '#f1eee8', ink2: '#a8a398', clay: '#d9794e', night: '#0a0a08' };
+const d = Object.fromEntries(Object.entries(D).map(([k, v]) => [k, hex(v)]));
+pairs.push(
+  ['[gelap] ink / paper', d.ink, d.paper, 4.5],
+  ['[gelap] ink-2 / paper', d.ink2, d.paper, 4.5],
+  ['[gelap] ink-2 / paper-2', d.ink2, d.paper2, 4.5],
+  ['[gelap] clay / paper (teks kecil)', d.clay, d.paper, 4.5],
+  ['[gelap] clay / paper-2', d.clay, d.paper2, 4.5],
+);
 let bad = 0;
 for (const [name, a, b, min] of pairs) {
   const r = ratio(a, b);
