@@ -1,4 +1,5 @@
-import { Link, NavLink } from 'react-router-dom';
+import { Link } from 'react-router-dom';
+import SlidingNav from '@/effects/SlidingNav.jsx';
 import { nav, site } from '@/data/site.js';
 
 export default function Header() {
@@ -8,13 +9,7 @@ export default function Header() {
         <Link to="/" className="header__logo" aria-label={`${site.name}, beranda`}>
           <em>{site.name}</em>
         </Link>
-        <nav className="header__nav" aria-label="Utama">
-          {nav.map((item) => (
-            <NavLink key={item.to} to={item.to} className="header__link label">
-              {item.label}
-            </NavLink>
-          ))}
-        </nav>
+        <SlidingNav items={nav} className="header__nav" linkClass="header__link label" />
       </div>
     </header>
   );
