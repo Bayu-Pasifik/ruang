@@ -2,6 +2,7 @@ import { useParams } from 'react-router-dom';
 import SplitLines from '@/effects/SplitLines.jsx';
 import CircleReveal from '@/effects/CircleReveal.jsx';
 import ImageSlice from '@/effects/ImageSlice.jsx';
+import BeforeAfter from '@/effects/BeforeAfter.jsx';
 import Img from '@/components/Img.jsx';
 import NotFound from '@/pages/NotFound.jsx';
 import projects from '@/data/projects.json';
@@ -47,6 +48,16 @@ export default function Project() {
       <section className="container section--tight pj-gallery" aria-label="Galeri">
         <ImageSlice photos={project.photos} label={'Galeri ' + project.title} renderImage={(photo) => <Img photo={photo} sizes="(min-width: 900px) 90vw, 100vw" fill />} />
       </section>
+
+      {project.compare && (
+        <section className="container section--tight pj-compare" aria-label="Sebelum dan sesudah">
+          <h2 className="display-m">Sebelum dan <em>sesudah</em></h2>
+          <BeforeAfter
+            before={<Img photo={project.compare.before} sizes="(min-width: 900px) 90vw, 100vw" fill />}
+            after={<Img photo={project.compare.after} sizes="(min-width: 900px) 90vw, 100vw" fill />}
+          />
+        </section>
+      )}
     </main>
   );
 }

@@ -15,3 +15,21 @@
 .slice__inner { position: absolute; top: 0; bottom: 0; }
 .gallery__bar { display: flex; justify-content: space-between; align-items: center; padding-top: var(--s-3); }
 .gallery__btns { display: flex; gap: var(--s-4); }
+
+/* Slider sebelum dan sesudah */
+.pj-compare { display: grid; gap: var(--s-4); }
+.ba { position: relative; aspect-ratio: 4 / 3; overflow: hidden; touch-action: pan-y; user-select: none; cursor: ew-resize; }
+@media (min-width: 900px) { .ba { aspect-ratio: 16 / 9; } }
+.ba__layer { position: absolute; inset: 0; }
+.ba__before { clip-path: inset(0 calc(100% - var(--v) * 1%) 0 0); }
+.ba__tag { position: absolute; bottom: var(--s-3); padding: 4px 8px; background: var(--paper); color: var(--ink); }
+.ba__tag--l { left: var(--s-3); }
+.ba__tag--r { right: var(--s-3); }
+.ba__handle { position: absolute; inset: 0; transform: translateX(calc(var(--v) * 1%)); pointer-events: none; }
+.ba__line { position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--paper); }
+.ba__knob {
+  position: absolute; left: 0; top: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px;
+  display: grid; place-items: center; border-radius: 50%;
+  background: var(--paper); color: var(--ink); pointer-events: auto; cursor: ew-resize;
+}
+.ba img { pointer-events: none; -webkit-user-drag: none; }
