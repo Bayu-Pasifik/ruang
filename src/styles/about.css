@@ -18,3 +18,16 @@
 @media (min-width: 900px) { .team { grid-template-columns: repeat(4, 1fr); } }
 .member__frame { position: relative; aspect-ratio: 3 / 4; overflow: hidden; }
 .member__name { margin-top: var(--s-3); }
+
+/* Penghargaan */
+.awards { border-top: 1px solid var(--line); }
+.award {
+  display: grid;
+  gap: var(--s-1);
+  padding-block: var(--s-3);
+  border-bottom: 1px solid var(--line);
+}
+@media (min-width: 900px) {
+  .award { grid-template-columns: 6rem 1fr 22rem; gap: var(--gutter); align-items: baseline; }
+}
+.about-credit { margin-top: var(--s-5); max-width: 70ch; }

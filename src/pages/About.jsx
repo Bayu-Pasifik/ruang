@@ -2,6 +2,7 @@ import SplitLines from '@/effects/SplitLines.jsx';
 import LayeredParallax from '@/effects/LayeredParallax.jsx';
 import Parallax from '@/effects/Parallax.jsx';
 import TiltCard from '@/effects/TiltCard.jsx';
+import awards from '@/data/awards.json';
 import team from '@/data/team.json';
 import Img from '@/components/Img.jsx';
 
@@ -58,6 +59,22 @@ export default function About() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="container section--tight" aria-labelledby="awards-title">
+        <h2 id="awards-title" className="display-m about-h">Penghargaan dan publikasi</h2>
+        <ul className="awards">
+          {awards.map((a) => (
+            <li key={a.title} className="award">
+              <span className="label muted">{a.year}</span>
+              <span className="body">{a.title}</span>
+              <span className="label muted">{a.kind} · {a.note}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="label muted about-credit" id="atribusi">
+          Semua gambar adalah ilustrasi buatan studio, dihasilkan dengan skrip di repositori ini. Tidak ada foto pihak ketiga. Studio, tim, dan penghargaan adalah fiktif dan hanya contoh.
+        </p>
       </section>
     </main>
   );

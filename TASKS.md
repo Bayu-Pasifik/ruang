@@ -70,7 +70,7 @@ Selesai bila: 8 halaman detail bisa dibuka dari indeks dan dari URL langsung.
 
 - [x] T6.1 Halaman Tentang dengan `layered-parallax`. (2)
 - [x] T6.2 Kartu tim dengan `tilt-card-3d`. (1)
-- [ ] T6.3 Daftar penghargaan. (0,5)
+- [x] T6.3 Daftar penghargaan. (0,5)
 - [ ] T6.4 Halaman Kontak dan formulir dengan validasi dasar. (1,5)
 
 ## Fase 7: Kursor khusus (3 jam)
