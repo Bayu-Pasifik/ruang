@@ -57,7 +57,7 @@ Selesai bila: beranda berjalan penuh di 390px dan 1280px tanpa error di konsol.
 ## Fase 5: Karya dan detail karya (9 jam)
 
 - [x] T5.1 Indeks karya: daftar teks besar dengan filter kategori. (2)
-- [ ] T5.2 Pratinjau foto yang mengikuti kursor (`hover-preview-list`). (2)
+- [x] T5.2 Pratinjau foto yang mengikuti kursor (`hover-preview-list`). (2)
 - [ ] T5.3 Versi mobile indeks: kartu bergambar tanpa hover. (1)
 - [ ] T5.4 Halaman detail: sampul dengan `circle-reveal`, blok data proyek. (2)
 - [ ] T5.5 Galeri dengan `image-slice-transition`. (1,5)

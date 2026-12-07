@@ -2,6 +2,8 @@ import { useRef, useState } from 'react';
 import SplitLines from '@/effects/SplitLines.jsx';
 import { TLink } from '@/effects/PageTransition.jsx';
 import { gsap, useGSAP, reduced } from '@/effects/gsap.js';
+import HoverPreview from '@/effects/HoverPreview.jsx';
+import Img from '@/components/Img.jsx';
 import projects from '@/data/projects.json';
 
 const filters = ['Semua', 'Rumah', 'Komersial', 'Interior'];
@@ -14,7 +16,7 @@ export default function Work() {
   useGSAP(
     () => {
       if (reduced()) return;
-      gsap.fromTo('.row', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power4.out', stagger: 0.05, clearProps: 'transform' });
+      gsap.fromTo('.row', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power4.out', stagger: 0.05, clearProps: 'all' });
     },
     { scope: list, dependencies: [filter] },
   );
@@ -35,7 +37,7 @@ export default function Work() {
 
       <ol ref={list} className="works">
         {shown.map((p) => (
-          <li key={p.slug} className="row">
+          <li key={p.slug} className="row" data-preview={p.slug}>
             <TLink to={'/karya/' + p.slug} className="row__link" data-cursor="Lihat">
               <span className="row__num label muted">{p.number}</span>
               <span className="row__title display-l">{p.title}</span>
@@ -44,6 +46,7 @@ export default function Work() {
           </li>
         ))}
       </ol>
+      <HoverPreview containerRef={list} items={shown} renderImage={(p) => <Img photo={p.photos[1] ?? p.cover} sizes="320px" fill />} />
     </main>
   );
 }

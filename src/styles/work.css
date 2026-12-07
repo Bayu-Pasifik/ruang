@@ -25,3 +25,23 @@
   .row__link { grid-template-columns: 6rem 1fr 10rem; }
   .row__meta { grid-column: 3; text-align: right; }
 }
+
+/* Pratinjau yang mengikuti kursor */
+.preview { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .preview {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 320px;
+    height: 420px;
+    z-index: 40;
+    pointer-events: none;
+    background: var(--paper-2);
+    will-change: transform, clip-path;
+  }
+  .preview__img { position: absolute; inset: 0; opacity: 0; }
+  .works .row { transition: opacity var(--dur-s) var(--ease-out); }
+  .works.is-hovering .row:not(:hover) { opacity: 0.35; }
+}
