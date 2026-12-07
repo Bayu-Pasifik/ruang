@@ -94,3 +94,8 @@ main { padding-top: var(--header-h); min-height: 100vh; }
 .preloader__num { font-variant-numeric: tabular-nums; color: var(--paper); }
 .preloader__num span { color: var(--paper); }
 .menu__num { color: rgba(241, 238, 232, 0.6); }
+
+/* 404 */
+.nf { padding-top: calc(var(--header-h) + var(--s-6)); padding-bottom: var(--section); row-gap: var(--s-6); align-items: center; min-height: calc(100svh - var(--header-h)); }
+.nf__text { display: grid; gap: var(--s-4); justify-items: start; }
+.nf__plan { width: 100%; height: auto; color: var(--ink); }

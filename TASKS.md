@@ -108,7 +108,7 @@ Catatan: GitHub Pages tidak mendukung rute SPA langsung. Gunakan `HashRouter` at
 
 - [ ] Versi bahasa Inggris.
 - [ ] Mode gelap.
-- [ ] Animasi halaman 404.
+- [x] Animasi halaman 404.
 - [ ] Domain khusus.
 
 ## Urutan prioritas jika waktu terbatas

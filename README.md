@@ -83,7 +83,7 @@ Lighthouse mobile pada situs yang sudah live di GitHub Pages (simulasi Slow 4G):
 | Tentang | 94 | 100 | 100 | 100 | 1,7 s |
 | Kontak | 91 | 100 | 100 | 100 | 2,1 s |
 
-Skor Performance berada tepat di atas target 90 dan bisa bergeser beberapa poin antar-pengukuran. 39 kombinasi rute dan lebar layar lolos  terhadap situs live. JS awal sekitar 144 kB (gzip); tiap halaman dimuat lewat `import()` terpisah.
+Skor Performance berada tepat di atas target 90 dan bisa bergeser beberapa poin antar-pengukuran. 39 kombinasi rute dan lebar layar lolos `npm run e2e` terhadap situs live. JS awal sekitar 144 kB (gzip); tiap halaman dimuat lewat `import()` terpisah.
 
 Uji perangkat: emulasi iPhone dan Pixel lolos. **Belum diuji di perangkat fisik** (iOS Safari, Android Chrome).
 
