@@ -45,3 +45,14 @@
   .works .row { transition: opacity var(--dur-s) var(--ease-out); }
   .works.is-hovering .row:not(:hover) { opacity: 0.35; }
 }
+
+/* Mobile / sentuh: kartu bergambar, tanpa hover */
+.cards { display: grid; gap: var(--s-5) var(--gutter); margin-bottom: var(--section); }
+.wcard__frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; }
+.wcard__meta { display: flex; flex-direction: column; gap: var(--s-1); padding-top: var(--s-3); }
+@media (min-width: 600px) { .cards { grid-template-columns: 1fr 1fr; } }
+.works { display: none; }
+@media (hover: hover) and (min-width: 900px) {
+  .works { display: block; }
+  .cards { display: none; }
+}

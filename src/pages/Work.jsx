@@ -35,7 +35,7 @@ export default function Work() {
         <p className="sr-only" aria-live="polite">{shown.length} proyek ditampilkan</p>
       </header>
 
-      <ol ref={list} className="works">
+      <ol ref={list} className="works" aria-label="Daftar karya">
         {shown.map((p) => (
           <li key={p.slug} className="row" data-preview={p.slug}>
             <TLink to={'/karya/' + p.slug} className="row__link" data-cursor="Lihat">
@@ -46,6 +46,19 @@ export default function Work() {
           </li>
         ))}
       </ol>
+      <ul className="cards" aria-label="Daftar karya">
+        {shown.map((p) => (
+          <li key={p.slug}>
+            <TLink to={'/karya/' + p.slug} className="wcard">
+              <div className="wcard__frame ph"><Img photo={p.cover} sizes="(min-width: 600px) 48vw, 92vw" fill /></div>
+              <div className="wcard__meta">
+                <span className="display-m">{p.title}</span>
+                <span className="label muted">{p.category} · {p.year}</span>
+              </div>
+            </TLink>
+          </li>
+        ))}
+      </ul>
       <HoverPreview containerRef={list} items={shown} renderImage={(p) => <Img photo={p.photos[1] ?? p.cover} sizes="320px" fill />} />
     </main>
   );
